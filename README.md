@@ -8,6 +8,11 @@ L = CE(100 · cos(f, t_c), y) + λ · mean_c [1 − cos(t_c, t_c^clip)]      (λ
 
 评测采用 base-to-new 协议（CoCoOp）：只用基础类的 K 张/类图像训练，分别报告基础类、新类准确率及调和均值 HM。数据集为 Flowers102 与 Oxford-IIIT Pet，K ∈ {1, 4, 8}，种子 {1, 2, 3}，λ ∈ {0, 1, 4, 8}。
 
+## 汇报材料
+
+- 阶段汇报 PPT：[`slides/阶段汇报_CLIP少样本一致性约束.pptx`](slides/)（含演讲备注），PDF 版同目录。
+- 第 9–10 页的 demo 结果表与预测图在本机运行 `bash scripts/demo.sh` 后，用 `tools/fill_ppt.py --demo outputs/demo/<时间戳>` 从 `results.json` 自动填入。
+
 ## 1. 环境（macOS Apple 芯片 / Linux + CUDA 均可）
 
 ```bash

@@ -64,13 +64,21 @@ def set_text(shape_or_cell, text, color=None, bold=None):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--pptx", required=True)
-    ap.add_argument("--demo", required=True, help="outputs/demo/<timestamp> directory")
+    ap.add_argument("--demo", default=None, help="outputs/demo/<timestamp> directory (optional: omit to only set --repo-url)")
     ap.add_argument("--repo-url", default=None)
     ap.add_argument("--out", default=None)
     a = ap.parse_args()
 
-    res = json.load(open(os.path.join(a.demo, "results.json"), encoding="utf-8"))
     prs = Presentation(a.pptx)
+    if a.repo_url:
+        _, ru = find(prs, "repo_url")
+        set_text(ru, a.repo_url)
+    if not a.demo:
+        out = a.out or a.pptx
+        prs.save(out)
+        print(f"wrote {out} (repo url only)")
+        return
+    res = json.load(open(os.path.join(a.demo, "results.json"), encoding="utf-8"))
     rows = res["rows"]
     lam = res["args"]["lam"]
 
@@ -99,10 +107,6 @@ def main():
 
     _, ev = find(prs, "ev_log")
     set_text(ev, f"outputs/demo/{stamp}/demo.log\n含时间、设备、torch 版本、commit {env['git_commit']}")
-    if a.repo_url:
-        _, ru = find(prs, "repo_url")
-        set_text(ru, a.repo_url)
-
     fig = os.path.join(a.demo, "predictions_new_classes.png")
     if os.path.isfile(fig):
         slide, slot = find(prs, "demo_figure_slot")
