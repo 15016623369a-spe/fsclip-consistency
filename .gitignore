@@ -1,0 +1,9 @@
+# raw data, feature cache and model weights are never committed
+data/
+cache/
+outputs/ckpt/
+outputs/demo/*/*.pt
+__pycache__/
+*.pyc
+.DS_Store
+# logs / results / figures under outputs/ ARE committed as verifiable evidence

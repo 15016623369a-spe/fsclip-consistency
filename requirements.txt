@@ -1,0 +1,14 @@
+# Python >= 3.9. Install torch/torchvision first following https://pytorch.org (CPU / CUDA / Apple MPS).
+torch>=2.1
+torchvision>=0.16
+ftfy
+regex
+tqdm
+numpy
+scipy
+scikit-learn
+matplotlib
+pillow
+python-pptx          # only for tools/fill_ppt.py
+# OpenAI CLIP (tokenizer + model definition):
+#   pip install git+https://github.com/openai/CLIP.git
