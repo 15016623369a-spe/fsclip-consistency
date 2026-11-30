@@ -56,7 +56,7 @@ class PromptLearner(nn.Module):
         if ctx_init:
             ctx_init = ctx_init.replace("_", " ")
             assert len(ctx_init.split()) == n_ctx, "ctx_init must have n_ctx words"
-            tok = clip.tokenize(ctx_init).to(self.device)
+            tok = clip.tokenize(ctx_init).long().to(self.device)
             with torch.no_grad():
                 emb = self.token_embedding(tok)
             ctx = emb[0, 1:1 + n_ctx].clone()
@@ -76,7 +76,7 @@ class PromptLearner(nn.Module):
             # int-argmax gaps on some MPS builds.
             eot = tok.long().argmax(dim=-1).to(self.device)
             with torch.no_grad():
-                emb = self.token_embedding(tok.to(self.device)).float()
+                emb = self.token_embedding(tok.long().to(self.device)).float()
             self._cache[key] = (emb[:, :1], emb[:, 1 + self.n_ctx:], eot)
         return self._cache[key]
 
@@ -113,7 +113,7 @@ class PromptCLIP(nn.Module):
             tok = clip.tokenize([self.template.format(c.replace("_", " ")) for c in classnames])
             eot = tok.long().argmax(dim=-1).to(dev)
             # identical to clip_model.encode_text(tok), but EOT index computed on CPU
-            emb = self.clip_model.token_embedding(tok.to(dev)).float()
+            emb = self.clip_model.token_embedding(tok.long().to(dev)).float()
             f = self.text_encoder(emb, eot).float()
             self._frozen[key] = f / f.norm(dim=-1, keepdim=True)
         return self._frozen[key]
