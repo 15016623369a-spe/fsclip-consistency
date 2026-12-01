@@ -80,6 +80,7 @@ def draw(samples, path, title):
         ax.set_axis_off()
     fig.suptitle(title, fontsize=11)
     fig.tight_layout()
+    fig.subplots_adjust(hspace=0.55, top=0.92)  # room for the two prediction lines under each image
     fig.savefig(path, dpi=150, bbox_inches="tight")
     plt.close(fig)
 

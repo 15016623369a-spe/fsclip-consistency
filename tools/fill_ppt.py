@@ -31,6 +31,13 @@ def find(prs, name):
     raise KeyError(f"shape {name!r} not found -- is this the original deck?")
 
 
+def find_opt(prs, name):
+    try:
+        return find(prs, name)
+    except KeyError:
+        return None, None
+
+
 def set_text(shape_or_cell, text, color=None, bold=None):
     """Replace text but keep the first run's formatting; '\n' starts new lines."""
     tf = shape_or_cell.text_frame
@@ -71,8 +78,9 @@ def main():
 
     prs = Presentation(a.pptx)
     if a.repo_url:
-        _, ru = find(prs, "repo_url")
-        set_text(ru, a.repo_url)
+        _, ru = find_opt(prs, "repo_url")
+        if ru is not None:
+            set_text(ru, a.repo_url)
     if not a.demo:
         out = a.out or a.pptx
         prs.save(out)
@@ -105,13 +113,24 @@ def main():
     _, m = find(prs, "demo_meta")
     set_text(m, meta)
 
-    _, ev = find(prs, "ev_log")
-    set_text(ev, f"outputs/demo/{stamp}/demo.log\n含时间、设备、torch 版本、commit {env['git_commit']}")
+    _, ev = find_opt(prs, "ev_log")
+    if ev is not None:
+        set_text(ev, f"outputs/demo/{stamp}/demo.log\n含时间、设备、torch 版本、commit {env['git_commit']}")
+
+    _, tk = find_opt(prs, "demo_takeaway")
+    if tk is not None and len(rows) >= 3:
+        zs, coop, ours = rows[0], rows[1], rows[2]
+        gap = ours["new_acc"] - zs["new_acc"]
+        set_text(tk, f"相对 CoOp：新类 {ours['new_acc'] - coop['new_acc']:+.2f}，基础类 "
+                     f"{ours['base_acc'] - coop['base_acc']:+.2f}，HM {ours['hm'] - coop['hm']:+.2f}；"
+                     f"新类比零样本{'低' if gap < 0 else '高'} {abs(gap):.2f}。"
+                     f"单种子结果，仅作可行性验证。")
     fig = os.path.join(a.demo, "predictions_new_classes.png")
     if os.path.isfile(fig):
         slide, slot = find(prs, "demo_figure_slot")
-        _, hint = find(prs, "demo_figure_hint")
-        hint._element.getparent().remove(hint._element)
+        _, hint = find_opt(prs, "demo_figure_hint")
+        if hint is not None:
+            hint._element.getparent().remove(hint._element)
         from PIL import Image
 
         with Image.open(fig) as im:
