@@ -1,0 +1,244 @@
+{
+  "dataset": "flowers102",
+  "shots": 4,
+  "seed": 1,
+  "epochs": 30,
+  "split_source": "oxford_official",
+  "n_test_base": 2473,
+  "n_test_new": 3676,
+  "env": {
+    "time": "2026-12-01T00:36:45",
+    "host": "jacedeMacBook-Air.local",
+    "platform": "macOS-15.6-arm64-arm-64bit",
+    "python": "3.10.22",
+    "torch": "2.14.1",
+    "device": "mps",
+    "git_commit": "d19ce3f-dirty"
+  },
+  "args": {
+    "dataset": "flowers102",
+    "shots": 4,
+    "seed": 1,
+    "lam": 8.0,
+    "epochs": 30,
+    "n_views": 8,
+    "n_show": 8,
+    "backbone": "ViT-B/16",
+    "root": "data",
+    "cache": "cache",
+    "out": "outputs/demo",
+    "device": "auto",
+    "num_workers": 2
+  },
+  "rows": [
+    {
+      "method": "Zero-shot CLIP",
+      "lam": null,
+      "base_acc": 71.28993125758188,
+      "new_acc": 77.74755168661589,
+      "hm": 74.37884088876345,
+      "train_time_s": 0.0,
+      "device_mem_mb": null
+    },
+    {
+      "method": "CoOp (λ=0)",
+      "lam": 0.0,
+      "base_acc": 89.8099474322685,
+      "new_acc": 70.67464635473341,
+      "hm": 79.10150281885635,
+      "train_time_s": 98.79477820800003,
+      "device_mem_mb": 3587.859375,
+      "peak_rss_mb": 1648.90625,
+      "steps": 210
+    },
+    {
+      "method": "Ours (λ=8)",
+      "lam": 8.0,
+      "base_acc": 85.11928831378891,
+      "new_acc": 74.83677910772579,
+      "hm": 79.64753672718825,
+      "train_time_s": 98.43705175000014,
+      "device_mem_mb": 3587.859375,
+      "peak_rss_mb": 1648.90625,
+      "steps": 210
+    }
+  ],
+  "samples": [
+    {
+      "path": "data/flowers-102/jpg/image_00612.jpg",
+      "gt": "watercress",
+      "zs_top1": "tree poppy",
+      "zs_p": 0.6501384973526001,
+      "ours_top1": "tree poppy",
+      "ours_p": 0.5932276248931885,
+      "ours_top3": [
+        [
+          "tree poppy",
+          0.593
+        ],
+        [
+          "californian poppy",
+          0.225
+        ],
+        [
+          "mallow",
+          0.075
+        ]
+      ]
+    },
+    {
+      "path": "data/flowers-102/jpg/image_04432.jpg",
+      "gt": "canna lily",
+      "zs_top1": "canna lily",
+      "zs_p": 0.8766038417816162,
+      "ours_top1": "canna lily",
+      "ours_p": 0.7792294025421143,
+      "ours_top3": [
+        [
+          "canna lily",
+          0.779
+        ],
+        [
+          "bearded iris",
+          0.156
+        ],
+        [
+          "bishop of llandaff",
+          0.022
+        ]
+      ]
+    },
+    {
+      "path": "data/flowers-102/jpg/image_07818.jpg",
+      "gt": "mexican petunia",
+      "zs_top1": "mexican petunia",
+      "zs_p": 0.8632030487060547,
+      "ours_top1": "mexican petunia",
+      "ours_p": 0.8519468903541565,
+      "ours_top3": [
+        [
+          "mexican petunia",
+          0.852
+        ],
+        [
+          "geranium",
+          0.022
+        ],
+        [
+          "bearded iris",
+          0.02
+        ]
+      ]
+    },
+    {
+      "path": "data/flowers-102/jpg/image_07577.jpg",
+      "gt": "bougainvillea",
+      "zs_top1": "bougainvillea",
+      "zs_p": 0.8815596699714661,
+      "ours_top1": "bougainvillea",
+      "ours_p": 0.9385960102081299,
+      "ours_top3": [
+        [
+          "bougainvillea",
+          0.939
+        ],
+        [
+          "azalea",
+          0.014
+        ],
+        [
+          "bishop of llandaff",
+          0.01
+        ]
+      ]
+    },
+    {
+      "path": "data/flowers-102/jpg/image_07392.jpg",
+      "gt": "foxglove",
+      "zs_top1": "foxglove",
+      "zs_p": 0.8510076403617859,
+      "ours_top1": "foxglove",
+      "ours_p": 0.4319230914115906,
+      "ours_top3": [
+        [
+          "foxglove",
+          0.432
+        ],
+        [
+          "clematis",
+          0.154
+        ],
+        [
+          "tree mallow",
+          0.116
+        ]
+      ]
+    },
+    {
+      "path": "data/flowers-102/jpg/image_00282.jpg",
+      "gt": "water lily",
+      "zs_top1": "water lily",
+      "zs_p": 0.985597550868988,
+      "ours_top1": "water lily",
+      "ours_p": 0.9943406581878662,
+      "ours_top3": [
+        [
+          "water lily",
+          0.994
+        ],
+        [
+          "lotus",
+          0.002
+        ],
+        [
+          "bromelia",
+          0.002
+        ]
+      ]
+    },
+    {
+      "path": "data/flowers-102/jpg/image_01641.jpg",
+      "gt": "clematis",
+      "zs_top1": "clematis",
+      "zs_p": 0.9891908168792725,
+      "ours_top1": "clematis",
+      "ours_p": 0.9917866587638855,
+      "ours_top3": [
+        [
+          "clematis",
+          0.992
+        ],
+        [
+          "tree mallow",
+          0.002
+        ],
+        [
+          "mexican petunia",
+          0.001
+        ]
+      ]
+    },
+    {
+      "path": "data/flowers-102/jpg/image_00533.jpg",
+      "gt": "cyclamen",
+      "zs_top1": "cyclamen",
+      "zs_p": 0.6364896893501282,
+      "ours_top1": "cyclamen",
+      "ours_p": 0.8091117143630981,
+      "ours_top3": [
+        [
+          "cyclamen",
+          0.809
+        ],
+        [
+          "spring crocus",
+          0.082
+        ],
+        [
+          "lotus",
+          0.058
+        ]
+      ]
+    }
+  ]
+}
