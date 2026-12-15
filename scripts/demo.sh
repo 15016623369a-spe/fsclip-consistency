@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# One-command demo for the live presentation / screen recording (< 10 min).
+# One-command demo for the live presentation / screen recording.
 #   bash scripts/demo.sh                 # Flowers102, K=4, λ=8, 30 epochs
 #   bash scripts/demo.sh --epochs 20     # extra args are passed to demo.py
 set -euo pipefail
 cd "$(dirname "$0")/.."
 echo "================ [0] code version ================"
-git log --oneline -n 5 || true
+if git rev-parse --git-dir >/dev/null 2>&1; then git log --oneline -n 5; fi
 echo "================ [1] environment ================="
 python scripts/env_check.py
 echo "================ [2] run demo ===================="

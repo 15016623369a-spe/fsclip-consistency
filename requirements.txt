@@ -1,14 +1,67 @@
-# Python >= 3.9. Install torch/torchvision first following https://pytorch.org (CPU / CUDA / Apple MPS).
-torch>=2.1
-torchvision>=0.16
-ftfy
-regex
-tqdm
-numpy
-scipy
-scikit-learn
-matplotlib
-pillow
-python-pptx          # only for tools/fill_ppt.py
-# OpenAI CLIP (tokenizer + model definition):
-#   pip install git+https://github.com/openai/CLIP.git
+# Python 3.10. OpenAI CLIP is pinned to its exact Git revision.
+clip @ git+https://github.com/openai/CLIP.git@d05afc436d78f1c48dc0dbf8e5980a9d471f35f6
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+ftfy==6.3.1
+contourpy==1.3.2
+cycler==0.12.1
+six==1.17.0
+Jinja2==3.1.6
+mpmath==1.3.0
+networkx==3.4.2
+
+# macOS Apple Silicon: reference environment
+torch==2.14.1 ; sys_platform == "darwin"
+torchvision==0.29.2 ; sys_platform == "darwin"
+matplotlib==3.10.9 ; sys_platform == "darwin"
+pillow==12.3.0 ; sys_platform == "darwin"
+packaging==26.4 ; sys_platform == "darwin"
+regex==2026.9.29 ; sys_platform == "darwin"
+tqdm==4.70.1 ; sys_platform == "darwin"
+pytest==9.2.0 ; sys_platform == "darwin"
+fonttools==4.65.0 ; sys_platform == "darwin"
+kiwisolver==1.5.1 ; sys_platform == "darwin"
+pyparsing==3.3.3 ; sys_platform == "darwin"
+python-dateutil==3.0.0 ; sys_platform == "darwin"
+joblib==1.6.0 ; sys_platform == "darwin"
+threadpoolctl==3.8.0 ; sys_platform == "darwin"
+wcwidth==0.9.5 ; sys_platform == "darwin"
+exceptiongroup==1.3.2 ; sys_platform == "darwin"
+iniconfig==2.3.1 ; sys_platform == "darwin"
+pluggy==1.7.0 ; sys_platform == "darwin"
+Pygments==2.21.0 ; sys_platform == "darwin"
+tomli==2.5.0 ; sys_platform == "darwin"
+typing_extensions==4.16.0 ; sys_platform == "darwin"
+filelock==4.1.0 ; sys_platform == "darwin"
+fsspec==2026.9.0 ; sys_platform == "darwin"
+MarkupSafe==3.0.4 ; sys_platform == "darwin"
+sympy==1.14.0 ; sys_platform == "darwin"
+setuptools==84.0.0 ; sys_platform == "darwin"
+
+# Linux x86-64: alternate versions. The PyTorch wheel supplies vendor constraints.
+torch==2.6.0 ; sys_platform != "darwin"
+torchvision==0.21.0 ; sys_platform != "darwin"
+matplotlib==3.10.3 ; sys_platform != "darwin"
+pillow==11.2.1 ; sys_platform != "darwin"
+packaging==25.0 ; sys_platform != "darwin"
+regex==2024.11.6 ; sys_platform != "darwin"
+tqdm==4.67.1 ; sys_platform != "darwin"
+pytest==8.4.1 ; sys_platform != "darwin"
+fonttools==4.58.2 ; sys_platform != "darwin"
+kiwisolver==1.4.8 ; sys_platform != "darwin"
+pyparsing==3.2.3 ; sys_platform != "darwin"
+python-dateutil==2.9.0.post0 ; sys_platform != "darwin"
+joblib==1.5.2 ; sys_platform != "darwin"
+threadpoolctl==3.6.0 ; sys_platform != "darwin"
+wcwidth==0.2.13 ; sys_platform != "darwin"
+exceptiongroup==1.3.0 ; sys_platform != "darwin"
+iniconfig==2.1.0 ; sys_platform != "darwin"
+pluggy==1.6.0 ; sys_platform != "darwin"
+Pygments==2.19.2 ; sys_platform != "darwin"
+tomli==2.2.1 ; sys_platform != "darwin"
+typing_extensions==4.13.2 ; sys_platform != "darwin"
+filelock==3.18.0 ; sys_platform != "darwin"
+fsspec==2025.5.1 ; sys_platform != "darwin"
+MarkupSafe==3.0.2 ; sys_platform != "darwin"
+sympy==1.13.1 ; sys_platform != "darwin"

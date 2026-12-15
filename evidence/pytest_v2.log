@@ -1,0 +1,41 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.10.22, pytest-9.2.0, pluggy-1.7.0 -- /Users/jace/miniforge3/envs/fsclip/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/jace/Desktop/clip/project
+collecting ... collected 32 items
+
+tests/test_aggregate.py::test_select_lambda_by_val PASSED                [  3%]
+tests/test_audit.py::ArchiveTests::test_archived_counts PASSED           [  6%]
+tests/test_audit.py::ArchiveTests::test_tampering_detected PASSED        [  9%]
+tests/test_data.py::test_flowers_official_and_base_new PASSED            [ 12%]
+tests/test_data.py::test_seed_determinism_and_difference PASSED          [ 15%]
+tests/test_data.py::test_pets_official_split PASSED                      [ 18%]
+tests/test_data.py::test_zhou_split_preferred PASSED                     [ 21%]
+tests/test_data.py::test_harmonic_mean PASSED                            [ 25%]
+tests/test_guards.py::GuardTests::test_duplicate_image PASSED            [ 28%]
+tests/test_guards.py::GuardTests::test_seed_and_split_mismatch 
+tests/test_guards.py::GuardTests::test_seed_and_split_mismatch PASSED    [ 31%]
+tests/test_model.py::ModelTests::test_consistency_math PASSED            [ 34%]
+tests/test_model.py::ModelTests::test_image_cache_roundtrip PASSED       [ 37%]
+tests/test_model.py::ModelTests::test_prompt_update_and_topk PASSED      [ 40%]
+tests/test_pairs.py::PairedTests::test_duplicate_row_rejected PASSED     [ 43%]
+tests/test_pairs.py::PairedTests::test_official_replay PASSED            [ 46%]
+tests/test_pipeline.py::IntegrationTests::test_training_to_checkpoint_and_prediction PASSED [ 50%]
+tests/test_reliability.py::ReliabilityTests::test_error_inputs_rejected PASSED [ 53%]
+tests/test_reliability.py::ReliabilityTests::test_hand_calculated_weights_and_equal_reliability PASSED [ 56%]
+tests/test_reliability.py::ReliabilityTests::test_mean_similarity_differs_from_majority_vote PASSED [ 59%]
+tests/test_reliability.py::ReliabilityTests::test_original_image_counting_and_view_duplication_invariance PASSED [ 62%]
+tests/test_reliability.py::ReliabilityTests::test_shuffle_determinism_multiset_and_rng_isolation PASSED [ 65%]
+tests/test_reliability.py::ReliabilityTests::test_tie_breaking_uses_first_class_index PASSED [ 68%]
+tests/test_v2_data_features.py::V2DataAndFeaturesTests::test_deterministic_augmentation_order_and_cache_invariance PASSED [ 71%]
+tests/test_v2_data_features.py::V2DataAndFeaturesTests::test_official_split_ignores_zhou_json_and_strict_k_rejects_shortage PASSED [ 75%]
+tests/test_v2_data_features.py::V2DataAndFeaturesTests::test_v2_cache_rejects_unverified_or_corrupted_metadata PASSED [ 78%]
+tests/test_v2_model_engine.py::V2ModelAndEngineTests::test_all_one_weights_match_legacy_loss_and_gradients PASSED [ 81%]
+tests/test_v2_model_engine.py::V2ModelAndEngineTests::test_gradient_isolation_and_val_test_anti_leakage PASSED [ 84%]
+tests/test_v2_model_engine.py::V2ModelAndEngineTests::test_invalid_weights_rejected PASSED [ 87%]
+tests/test_v2_model_engine.py::V2ModelAndEngineTests::test_lambda_zero_recovers_pure_ce_loss_and_gradients PASSED [ 90%]
+tests/test_v2_model_engine.py::V2ModelAndEngineTests::test_weighted_consistency_hand_calculated_and_parity PASSED [ 93%]
+tests/test_v2_pipeline_audit.py::V2PipelineAndAuditTests::test_checkpoint_save_reload_exact_prediction_parity PASSED [ 96%]
+tests/test_v2_pipeline_audit.py::V2PipelineAndAuditTests::test_smoke_end_to_end_resume_predict_and_audit PASSED [100%]
+
+==================== 32 passed, 4 subtests passed in 3.78s =====================

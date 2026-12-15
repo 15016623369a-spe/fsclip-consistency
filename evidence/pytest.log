@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.10.22, pytest-9.2.0, pluggy-1.7.0
+collecting ... collected 16 items
+
+tests/test_aggregate.py::test_select_lambda_by_val PASSED                [  6%]
+tests/test_audit.py::ArchiveTests::test_archived_counts PASSED           [ 12%]
+tests/test_audit.py::ArchiveTests::test_tampering_detected PASSED        [ 18%]
+tests/test_data.py::test_flowers_official_and_base_new PASSED            [ 25%]
+tests/test_data.py::test_seed_determinism_and_difference PASSED          [ 31%]
+tests/test_data.py::test_pets_official_split PASSED                      [ 37%]
+tests/test_data.py::test_zhou_split_preferred PASSED                     [ 43%]
+tests/test_data.py::test_harmonic_mean PASSED                            [ 50%]
+tests/test_guards.py::GuardTests::test_duplicate_image PASSED            [ 56%]
+tests/test_guards.py::GuardTests::test_seed_and_split_mismatch 
+tests/test_guards.py::GuardTests::test_seed_and_split_mismatch PASSED    [ 62%]
+tests/test_model.py::ModelTests::test_consistency_math PASSED            [ 68%]
+tests/test_model.py::ModelTests::test_image_cache_roundtrip PASSED       [ 75%]
+tests/test_model.py::ModelTests::test_prompt_update_and_topk PASSED      [ 81%]
+tests/test_pairs.py::PairedTests::test_duplicate_row_rejected PASSED     [ 87%]
+tests/test_pairs.py::PairedTests::test_official_replay PASSED            [ 93%]
+tests/test_pipeline.py::IntegrationTests::test_training_to_checkpoint_and_prediction PASSED [100%]
+
+==================== 16 passed, 4 subtests passed in 3.45s =====================

@@ -1,4 +1,4 @@
-"""End-to-end demo for the stage report (fits in < 10 min on a laptop).
+"""End-to-end demo for the stage report.
 
   1. load CLIP ViT-B/16 and the Flowers102 base-to-new few-shot task
   2. zero-shot CLIP on base / new classes
@@ -87,6 +87,8 @@ def draw(samples, path, title):
 
 def main():
     a = get_args()
+    if a.lam <= 0 or a.n_show < 1 or min(a.epochs, a.shots, a.n_views) < 1:
+        raise ValueError("Demo requires positive lambda, shots, views, samples and epochs")
     out = os.path.join(a.out, now_str())
     os.makedirs(out, exist_ok=True)
     log = setup_logger(os.path.join(out, "demo.log"))

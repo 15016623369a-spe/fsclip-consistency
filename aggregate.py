@@ -31,10 +31,14 @@ def ms(vals):
 def load(results_dir):
     rows = []
     for f in sorted(glob.glob(os.path.join(results_dir, "*.json"))):
-        js = json.load(open(f))
+        with open(f, encoding="utf-8") as handle:
+            js = json.load(handle)
         for r in js["records"]:
             rows.append({**r, "dataset": js["dataset"], "shots": js["shots"], "seed": js["seed"],
-                         "split_source": js.get("split_source")})
+                         "split_source": js.get("split_source"),
+                         "_settings": tuple(js.get("args", {}).get(key) for key in
+                                            ("backbone", "epochs", "lr", "batch_size",
+                                             "n_ctx", "ctx_init", "n_views", "num_workers"))})
     return rows
 
 
@@ -43,6 +47,23 @@ def aggregate(rows):
     groups = defaultdict(list)
     for r in rows:
         groups[(r["dataset"], r["shots"], r["method"], r["lam"])].append(r)
+
+    # A paired comparison requires exactly one record per seed and method.
+    protocols = {}
+    seeds = {}
+    for (dataset, shots, method, lam), group in groups.items():
+        key = (dataset, shots)
+        ids = {r["seed"] for r in group}
+        if len(ids) != len(group):
+            raise ValueError(f"Duplicate seed for {key}, {method}, lambda={lam}")
+        if seeds.setdefault(key, ids) != ids:
+            raise ValueError(f"Unpaired seeds for {key}")
+        for r in group:
+            settings = (r.get("split_source"), r.get("_settings"))
+            if protocols.setdefault(key, settings) != settings:
+                raise ValueError(f"Mixed protocols for {key}")
+            if method == "ours" and (r.get("val_acc") is None or not np.isfinite(r["val_acc"])):
+                raise ValueError("Missing base validation score")
 
     def stat(rs):
         out = {"n_seeds": len(rs)}
@@ -76,12 +97,9 @@ def to_markdown(table, cols):
 
 
 def plot(main, ablation, out):
-    try:
-        import matplotlib
-        matplotlib.use("Agg")
-        import matplotlib.pyplot as plt
-    except Exception:
-        return
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
     for ds in sorted({a["dataset"] for a in ablation}):
         fig, ax = plt.subplots(1, 3, figsize=(12, 3.4))
         for k in sorted({a["shots"] for a in ablation if a["dataset"] == ds}):
@@ -121,13 +139,14 @@ def main():
                 ("HM", lambda r: r["hm_txt"]), ("Seeds", lambda r: r["n_seeds"])]
     md = "## Main results\n\n" + to_markdown(main_t, cols) + "\n## λ ablation\n\n" + to_markdown(abl_t, abl_cols)
     md += f"\nSplit source(s): {sorted({str(r['split_source']) for r in rows})}\n"
-    open(os.path.join(a.out, "summary.md"), "w").write(md)
-    with open(os.path.join(a.out, "main_results.csv"), "w", newline="") as f:
+    with open(os.path.join(a.out, "summary.md"), "w", encoding="utf-8") as handle:
+        handle.write(md)
+    with open(os.path.join(a.out, "main_results.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow([c for c, _ in cols])
         w.writerows([[fn(r) for _, fn in cols] for r in main_t])
-    json.dump({"main": main_t, "ablation": abl_t}, open(os.path.join(a.out, "summary.json"), "w"),
-              indent=2, ensure_ascii=False)
+    with open(os.path.join(a.out, "summary.json"), "w", encoding="utf-8") as handle:
+        json.dump({"main": main_t, "ablation": abl_t}, handle, indent=2, ensure_ascii=False)
     plot(main_t, abl_t, a.out)
     print(md)
 

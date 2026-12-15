@@ -21,6 +21,7 @@ Split policy
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import math
 import os
@@ -130,18 +131,57 @@ def _read_zhou_split(path: str, image_dir: str) -> Tuple[Dict[str, List[Item]], 
     return out, classnames
 
 
-def index_flowers102(root: str) -> DatasetIndex:
+def stable_image_id(path: str, root: str | None = None) -> str:
+    """Return a deterministic, OS-independent image identifier (never using Python hash())."""
+    if root is not None:
+        try:
+            rel = os.path.relpath(os.path.realpath(path), os.path.realpath(root))
+            if not rel.startswith(".."):
+                return rel.replace(os.sep, "/")
+        except ValueError:
+            pass
+    return os.path.basename(path)
+
+
+def index_fingerprint(index: DatasetIndex, root: str | None = None) -> str:
+    """Compute a deterministic SHA-256 fingerprint of class order and split image IDs."""
+    payload = {
+        "name": index.name,
+        "split_source": index.split_source,
+        "classnames": list(index.classnames),
+        "train": [[stable_image_id(p, root), int(y)] for p, y in index.train],
+        "val": [[stable_image_id(p, root), int(y)] for p, y in index.val],
+        "test": [[stable_image_id(p, root), int(y)] for p, y in index.test],
+    }
+    raw = json.dumps(payload, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
+    return hashlib.sha256(raw.encode("utf-8")).hexdigest()
+
+
+def index_flowers102(root: str, split: str = "auto") -> DatasetIndex:
+    if split not in ("auto", "official", "zhou"):
+        raise ValueError(f"Unknown split policy {split!r}; choose from ('auto', 'official', 'zhou')")
     d = os.path.join(root, DATASET_DIRS["flowers102"])
     img_dir = os.path.join(d, "jpg")
     zhou = os.path.join(d, ZHOU_SPLIT_FILES["flowers102"])
-    if os.path.isfile(zhou):
+    if split == "zhou":
+        if not os.path.isfile(zhou):
+            raise FileNotFoundError(f"Requested Zhou split not found: {zhou}")
         splits, names = _read_zhou_split(zhou, img_dir)
         return DatasetIndex("flowers102", names, splits["train"], splits["val"],
                             splits["test"], "coop_zhou")
-    from scipy.io import loadmat  # local import: only needed for the fallback
+    if split == "auto" and os.path.isfile(zhou):
+        splits, names = _read_zhou_split(zhou, img_dir)
+        return DatasetIndex("flowers102", names, splits["train"], splits["val"],
+                            splits["test"], "coop_zhou")
+    from scipy.io import loadmat  # local import: only needed for the official MAT files
 
-    labels = loadmat(os.path.join(d, "imagelabels.mat"))["labels"][0]  # 1..102
-    setid = loadmat(os.path.join(d, "setid.mat"))
+    labels_path = os.path.join(d, "imagelabels.mat")
+    setid_path = os.path.join(d, "setid.mat")
+    if not os.path.isfile(labels_path) or not os.path.isfile(setid_path):
+        raise FileNotFoundError(f"Official Flowers102 split files missing in {d}")
+
+    labels = loadmat(labels_path)["labels"][0]  # 1..102
+    setid = loadmat(setid_path)
 
     def make(key: str) -> List[Item]:
         ids = sorted(int(i) for i in setid[key][0])
@@ -155,18 +195,29 @@ def _pets_classname(stem: str) -> str:
     return " ".join(stem.split("_")[:-1]).lower()
 
 
-def index_pets(root: str, val_ratio: float = 0.2) -> DatasetIndex:
+def index_pets(root: str, val_ratio: float = 0.2, split: str = "auto") -> DatasetIndex:
+    if split not in ("auto", "official", "zhou"):
+        raise ValueError(f"Unknown split policy {split!r}; choose from ('auto', 'official', 'zhou')")
     d = os.path.join(root, DATASET_DIRS["pets"])
     img_dir = os.path.join(d, "images")
     zhou = os.path.join(d, ZHOU_SPLIT_FILES["pets"])
-    if os.path.isfile(zhou):
+    if split == "zhou":
+        if not os.path.isfile(zhou):
+            raise FileNotFoundError(f"Requested Zhou split not found: {zhou}")
+        splits, names = _read_zhou_split(zhou, img_dir)
+        return DatasetIndex("pets", names, splits["train"], splits["val"], splits["test"],
+                            "coop_zhou")
+    if split == "auto" and os.path.isfile(zhou):
         splits, names = _read_zhou_split(zhou, img_dir)
         return DatasetIndex("pets", names, splits["train"], splits["val"], splits["test"],
                             "coop_zhou")
 
     def read(fname: str) -> List[Tuple[str, int, str]]:
+        fpath = os.path.join(d, "annotations", fname)
+        if not os.path.isfile(fpath):
+            raise FileNotFoundError(f"Official Pets annotation file missing: {fpath}")
         rows = []
-        with open(os.path.join(d, "annotations", fname)) as f:
+        with open(fpath) as f:
             for line in f:
                 line = line.strip()
                 if not line or line.startswith("#"):
@@ -216,12 +267,12 @@ def ensure_downloaded(name: str, root: str) -> None:
         datasets.OxfordIIITPet(root, split="test", download=True)
 
 
-def load_index(name: str, root: str, download: bool = True) -> DatasetIndex:
+def load_index(name: str, root: str, download: bool = True, split: str = "auto") -> DatasetIndex:
     if name not in DATASET_DIRS:
         raise ValueError(f"unknown dataset {name!r}; choose from {list(DATASET_DIRS)}")
     if download:
         ensure_downloaded(name, root)
-    return index_flowers102(root) if name == "flowers102" else index_pets(root)
+    return index_flowers102(root, split=split) if name == "flowers102" else index_pets(root, split=split)
 
 
 # --------------------------------------------------------------------------
@@ -239,39 +290,114 @@ def _subset(items: Sequence[Item], classes: Sequence[int]) -> List[Item]:
     return [(p, remap[y]) for p, y in items if y in remap]
 
 
-def sample_few_shot(items: Sequence[Item], shots: int, seed: int) -> List[Item]:
-    """Sample ``shots`` images per class (all of them if a class has fewer)."""
+def sample_few_shot(
+    items: Sequence[Item],
+    shots: int,
+    seed: int,
+    num_classes: int | None = None,
+    strict: bool = False,
+    classnames: Sequence[str] | None = None,
+) -> List[Item]:
+    """Sample ``shots`` images per class.
+
+    When ``strict=True``, raises ``ValueError`` if any class is missing or has
+    fewer than ``shots`` available images.
+    """
     by_cls: Dict[int, List[Item]] = defaultdict(list)
     for it in items:
         by_cls[it[1]].append(it)
     rng = random.Random(seed)
     out: List[Item] = []
-    for y in sorted(by_cls):
-        pool = sorted(by_cls[y])
+    class_ids = list(range(num_classes)) if num_classes is not None else sorted(by_cls)
+    for y in class_ids:
+        pool = sorted(by_cls.get(y, []))
+        if strict and len(pool) < shots:
+            cname = classnames[y] if classnames is not None and y < len(classnames) else str(y)
+            raise ValueError(
+                f"Class {y} ({cname!r}) has only {len(pool)} images, fewer than requested K={shots}"
+            )
+        if not pool:
+            continue
         out += pool if len(pool) <= shots else rng.sample(pool, shots)
     return out
 
 
-def build_task(index: DatasetIndex, shots: int, seed: int) -> Base2NewTask:
+def build_task(
+    index: DatasetIndex,
+    shots: int,
+    seed: int,
+    strict_shots: bool = False,
+) -> Base2NewTask:
+    if shots < 1:
+        raise ValueError("shots must be positive")
+    if not index.classnames or len(set(index.classnames)) != len(index.classnames):
+        raise ValueError("Dataset classnames must be nonempty and unique")
+    seen = set()
+    for split_name, items in (("train", index.train), ("val", index.val), ("test", index.test)):
+        for path, label in items:
+            key = os.path.realpath(path)
+            if key in seen:
+                raise ValueError(f"Repeated image path in {split_name}: {path}")
+            if not 0 <= label < len(index.classnames):
+                raise ValueError(f"Invalid class id in {split_name}: {label}")
+            seen.add(key)
     base, new = base_new_classes(len(index.classnames))
+    base_names = [index.classnames[c] for c in base]
+    new_names = [index.classnames[c] for c in new]
     train_b = _subset(index.train, base)
     val_b = _subset(index.val, base)
+    test_b = _subset(index.test, base)
+    test_n = _subset(index.test, new)
+
+    train_sampled = sample_few_shot(
+        train_b, shots, seed, num_classes=len(base), strict=strict_shots, classnames=base_names
+    )
+    val_sampled = sample_few_shot(
+        val_b, min(shots, 4), seed, num_classes=len(base), strict=False, classnames=base_names
+    )
+    if strict_shots:
+        val_counts = defaultdict(int)
+        for _, y in val_sampled:
+            val_counts[y] += 1
+        test_b_counts = defaultdict(int)
+        for _, y in test_b:
+            test_b_counts[y] += 1
+        test_n_counts = defaultdict(int)
+        for _, y in test_n:
+            test_n_counts[y] += 1
+        for y, cname in enumerate(base_names):
+            if val_counts[y] < 1:
+                raise ValueError(f"Base class {y} ({cname!r}) has 0 validation images")
+            if test_b_counts[y] < 1:
+                raise ValueError(f"Base class {y} ({cname!r}) has 0 test images")
+        for y, cname in enumerate(new_names):
+            if test_n_counts[y] < 1:
+                raise ValueError(f"New class {y} ({cname!r}) has 0 test images")
+
     task = Base2NewTask(
         dataset=index.name,
         shots=shots,
         seed=seed,
-        base_classnames=[index.classnames[c] for c in base],
-        new_classnames=[index.classnames[c] for c in new],
-        train_base=sample_few_shot(train_b, shots, seed),
+        base_classnames=base_names,
+        new_classnames=new_names,
+        train_base=train_sampled,
         # CoOp convention: validation uses min(K, 4) shots per class.
-        val_base=sample_few_shot(val_b, min(shots, 4), seed),
-        test_base=_subset(index.test, base),
-        test_new=_subset(index.test, new),
+        val_base=val_sampled,
+        test_base=test_b,
+        test_new=test_n,
         split_source=index.split_source,
+        meta={"strict_shots": strict_shots},
     )
     # Hard guarantee of the protocol: no new-class image is ever used for training/val.
-    new_paths = {p for p, _ in task.test_new}
-    assert not new_paths & {p for p, _ in task.train_base + task.val_base}
+    new_paths = {os.path.realpath(p) for p, _ in task.test_new}
+    base_test_paths = {os.path.realpath(p) for p, _ in task.test_base}
+    train_val_paths = {os.path.realpath(p) for p, _ in task.train_base + task.val_base}
+    if new_paths & train_val_paths:
+        raise ValueError("Leakage detected: new-class test image found in train/val")
+    if base_test_paths & train_val_paths:
+        raise ValueError("Leakage detected: base-class test image found in train/val")
+    if new_paths & base_test_paths:
+        raise ValueError("Leakage detected: image appears in both base and new test sets")
     return task
 
 

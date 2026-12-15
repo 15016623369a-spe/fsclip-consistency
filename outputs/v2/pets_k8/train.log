@@ -1,0 +1,139 @@
+2026-12-15 08:56:07 | INFO | ============================================================================
+2026-12-15 08:56:07 | INFO | FSCLIP V2 | dataset=pets split=oxford_official+val20 K=8 seeds=[1, 2, 3] lam=8 eps=0.1 smoke=False
+2026-12-15 08:56:07 | INFO | config_fingerprint=586e386a4a586cdd58ef575367bbbd5baf7b3ac50b6b22d3871fdb417b6909bd | device=mps
+2026-12-15 08:56:07 | INFO | methods=['zero', 'coop', 'fixed', 'adaptive', 'shuffled', 'fusion']
+2026-12-15 08:56:07 | INFO | ----------------------------------------------------------------------------
+2026-12-15 08:56:07 | INFO | [seed 1] Stage 1: Preparing base train/val features (test set untouched)
+2026-12-15 08:56:07 | INFO | pets: 37 classes | train 2944 | val 736 | test 3669 | split=oxford_official+val20
+2026-12-15 08:56:07 | INFO | [pets] K=8 seed=1 | base classes 19 / new classes 18 | train(base) 152 | val(base) 76 | test base 1881 / new 1788 | split=oxford_official+val20
+2026-12-15 08:56:08 | INFO | encoding 126 images x 8 view(s) [train] -> v2_pets_ViT-B-16_train8_0af182004445.pt
+2026-12-15 08:56:29 | INFO | [seed 1] Reliability estimated in 0.0884s | mean_r=0.9079 low(<0.5)=0/19 w_min=0.7193 w_max=1.0914 all_equal=False
+2026-12-15 08:56:29 | INFO | [seed 1 | coop] training 30 epochs (lam=0, weight_source=none)
+2026-12-15 08:56:30 | INFO |   ep   1/30 lr 1.00e-05 loss 0.6004 (ce 0.6004, w_cons 0.0272, 1-cos 0.0272) train_acc 86.8 val_acc 80.3
+2026-12-15 08:56:34 | INFO |   ep   5/30 lr 1.91e-03 loss 0.2262 (ce 0.2262, w_cons 0.0888, 1-cos 0.0888) train_acc 93.4 val_acc 96.1
+2026-12-15 08:56:39 | INFO |   ep  10/30 lr 1.59e-03 loss 0.1313 (ce 0.1313, w_cons 0.1331, 1-cos 0.1331) train_acc 96.1 val_acc 94.7
+2026-12-15 08:56:43 | INFO |   ep  15/30 lr 1.10e-03 loss 0.1229 (ce 0.1229, w_cons 0.1337, 1-cos 0.1337) train_acc 98.0 val_acc 94.7
+2026-12-15 08:56:48 | INFO |   ep  20/30 lr 5.93e-04 loss 0.1228 (ce 0.1228, w_cons 0.1617, 1-cos 0.1617) train_acc 98.0 val_acc 94.7
+2026-12-15 08:56:52 | INFO |   ep  25/30 lr 1.91e-04 loss 0.1057 (ce 0.1057, w_cons 0.1804, 1-cos 0.1804) train_acc 98.0 val_acc 94.7
+2026-12-15 08:56:57 | INFO |   ep  30/30 lr 5.48e-06 loss 0.0839 (ce 0.0839, w_cons 0.1803, 1-cos 0.1803) train_acc 97.4 val_acc 94.7
+2026-12-15 08:56:57 | INFO | [seed 1 | fixed] training 30 epochs (lam=8, weight_source=uniform)
+2026-12-15 08:56:58 | INFO |   ep   1/30 lr 1.00e-05 loss 0.8168 (ce 0.5996, w_cons 0.0272, 1-cos 0.0272) train_acc 86.8 val_acc 80.3
+2026-12-15 08:57:02 | INFO |   ep   5/30 lr 1.91e-03 loss 0.4558 (ce 0.2680, w_cons 0.0235, 1-cos 0.0235) train_acc 91.4 val_acc 90.8
+2026-12-15 08:57:06 | INFO |   ep  10/30 lr 1.59e-03 loss 0.3178 (ce 0.2004, w_cons 0.0147, 1-cos 0.0147) train_acc 94.7 val_acc 92.1
+2026-12-15 08:57:11 | INFO |   ep  15/30 lr 1.10e-03 loss 0.2970 (ce 0.1991, w_cons 0.0122, 1-cos 0.0122) train_acc 94.7 val_acc 92.1
+2026-12-15 08:57:16 | INFO |   ep  20/30 lr 5.93e-04 loss 0.3046 (ce 0.2129, w_cons 0.0115, 1-cos 0.0115) train_acc 95.4 val_acc 92.1
+2026-12-15 08:57:20 | INFO |   ep  25/30 lr 1.91e-04 loss 0.2972 (ce 0.2073, w_cons 0.0112, 1-cos 0.0112) train_acc 94.7 val_acc 90.8
+2026-12-15 08:57:25 | INFO |   ep  30/30 lr 5.48e-06 loss 0.2674 (ce 0.1779, w_cons 0.0112, 1-cos 0.0112) train_acc 93.4 val_acc 90.8
+2026-12-15 08:57:25 | INFO | [seed 1 | adaptive] training 30 epochs (lam=8, weight_source=reliability_train_base)
+2026-12-15 08:57:26 | INFO |   ep   1/30 lr 1.00e-05 loss 0.8072 (ce 0.5996, w_cons 0.0260, 1-cos 0.0272) train_acc 86.8 val_acc 80.3
+2026-12-15 08:57:30 | INFO |   ep   5/30 lr 1.91e-03 loss 0.4518 (ce 0.2687, w_cons 0.0229, 1-cos 0.0238) train_acc 92.1 val_acc 90.8
+2026-12-15 08:57:34 | INFO |   ep  10/30 lr 1.59e-03 loss 0.3154 (ce 0.2000, w_cons 0.0144, 1-cos 0.0151) train_acc 94.7 val_acc 90.8
+2026-12-15 08:57:39 | INFO |   ep  15/30 lr 1.10e-03 loss 0.2940 (ce 0.1982, w_cons 0.0120, 1-cos 0.0125) train_acc 94.7 val_acc 92.1
+2026-12-15 08:57:43 | INFO |   ep  20/30 lr 5.93e-04 loss 0.3017 (ce 0.2116, w_cons 0.0113, 1-cos 0.0118) train_acc 94.7 val_acc 90.8
+2026-12-15 08:57:48 | INFO |   ep  25/30 lr 1.91e-04 loss 0.2944 (ce 0.2060, w_cons 0.0110, 1-cos 0.0116) train_acc 94.7 val_acc 90.8
+2026-12-15 08:57:53 | INFO |   ep  30/30 lr 5.48e-06 loss 0.2648 (ce 0.1769, w_cons 0.0110, 1-cos 0.0115) train_acc 93.4 val_acc 90.8
+2026-12-15 08:57:53 | INFO | [seed 1 | shuffled] training 30 epochs (lam=8, weight_source=shuffled_train_base)
+2026-12-15 08:57:54 | INFO |   ep   1/30 lr 1.00e-05 loss 0.8188 (ce 0.5996, w_cons 0.0274, 1-cos 0.0272) train_acc 86.8 val_acc 80.3
+2026-12-15 08:57:58 | INFO |   ep   5/30 lr 1.91e-03 loss 0.4553 (ce 0.2676, w_cons 0.0235, 1-cos 0.0234) train_acc 91.4 val_acc 90.8
+2026-12-15 08:58:03 | INFO |   ep  10/30 lr 1.59e-03 loss 0.3168 (ce 0.2003, w_cons 0.0146, 1-cos 0.0146) train_acc 94.7 val_acc 90.8
+2026-12-15 08:58:07 | INFO |   ep  15/30 lr 1.10e-03 loss 0.2967 (ce 0.1991, w_cons 0.0122, 1-cos 0.0122) train_acc 94.7 val_acc 92.1
+2026-12-15 08:58:12 | INFO |   ep  20/30 lr 5.93e-04 loss 0.3044 (ce 0.2133, w_cons 0.0114, 1-cos 0.0114) train_acc 95.4 val_acc 92.1
+2026-12-15 08:58:17 | INFO |   ep  25/30 lr 1.91e-04 loss 0.2970 (ce 0.2077, w_cons 0.0112, 1-cos 0.0111) train_acc 94.7 val_acc 90.8
+2026-12-15 08:58:22 | INFO |   ep  30/30 lr 5.48e-06 loss 0.2673 (ce 0.1783, w_cons 0.0111, 1-cos 0.0111) train_acc 93.4 val_acc 90.8
+2026-12-15 08:58:22 | INFO | ----------------------------------------------------------------------------
+2026-12-15 08:58:22 | INFO | [seed 2] Stage 1: Preparing base train/val features (test set untouched)
+2026-12-15 08:58:22 | INFO | pets: 37 classes | train 2944 | val 736 | test 3669 | split=oxford_official+val20
+2026-12-15 08:58:22 | INFO | [pets] K=8 seed=2 | base classes 19 / new classes 18 | train(base) 152 | val(base) 76 | test base 1881 / new 1788 | split=oxford_official+val20
+2026-12-15 08:58:22 | INFO | encoding 99 images x 8 view(s) [train] -> v2_pets_ViT-B-16_train8_0af182004445.pt
+2026-12-15 08:58:39 | INFO | [seed 2] Reliability estimated in 0.0746s | mean_r=0.8684 low(<0.5)=1/19 w_min=0.2323 w_max=1.1359 all_equal=False
+2026-12-15 08:58:39 | INFO | [seed 2 | coop] training 30 epochs (lam=0, weight_source=none)
+2026-12-15 08:58:40 | INFO |   ep   1/30 lr 1.00e-05 loss 0.6946 (ce 0.6946, w_cons 0.0272, 1-cos 0.0272) train_acc 85.5 val_acc 82.9
+2026-12-15 08:58:44 | INFO |   ep   5/30 lr 1.91e-03 loss 0.2384 (ce 0.2384, w_cons 0.1004, 1-cos 0.1004) train_acc 93.4 val_acc 90.8
+2026-12-15 08:58:49 | INFO |   ep  10/30 lr 1.59e-03 loss 0.1302 (ce 0.1302, w_cons 0.2214, 1-cos 0.2214) train_acc 96.1 val_acc 90.8
+2026-12-15 08:58:53 | INFO |   ep  15/30 lr 1.10e-03 loss 0.0997 (ce 0.0997, w_cons 0.2288, 1-cos 0.2288) train_acc 98.7 val_acc 93.4
+2026-12-15 08:58:58 | INFO |   ep  20/30 lr 5.93e-04 loss 0.0978 (ce 0.0978, w_cons 0.2074, 1-cos 0.2074) train_acc 96.7 val_acc 93.4
+2026-12-15 08:59:03 | INFO |   ep  25/30 lr 1.91e-04 loss 0.0795 (ce 0.0795, w_cons 0.2513, 1-cos 0.2513) train_acc 99.3 val_acc 93.4
+2026-12-15 08:59:08 | INFO |   ep  30/30 lr 5.48e-06 loss 0.0647 (ce 0.0647, w_cons 0.2441, 1-cos 0.2441) train_acc 99.3 val_acc 93.4
+2026-12-15 08:59:08 | INFO | [seed 2 | fixed] training 30 epochs (lam=8, weight_source=uniform)
+2026-12-15 08:59:09 | INFO |   ep   1/30 lr 1.00e-05 loss 0.9112 (ce 0.6940, w_cons 0.0272, 1-cos 0.0272) train_acc 85.5 val_acc 82.9
+2026-12-15 08:59:13 | INFO |   ep   5/30 lr 1.91e-03 loss 0.4586 (ce 0.2810, w_cons 0.0222, 1-cos 0.0222) train_acc 90.8 val_acc 89.5
+2026-12-15 08:59:18 | INFO |   ep  10/30 lr 1.59e-03 loss 0.3379 (ce 0.2187, w_cons 0.0149, 1-cos 0.0149) train_acc 93.4 val_acc 89.5
+2026-12-15 08:59:23 | INFO |   ep  15/30 lr 1.10e-03 loss 0.2981 (ce 0.1961, w_cons 0.0127, 1-cos 0.0127) train_acc 96.1 val_acc 90.8
+2026-12-15 08:59:28 | INFO |   ep  20/30 lr 5.93e-04 loss 0.2935 (ce 0.1943, w_cons 0.0124, 1-cos 0.0124) train_acc 93.4 val_acc 90.8
+2026-12-15 08:59:33 | INFO |   ep  25/30 lr 1.91e-04 loss 0.2899 (ce 0.1931, w_cons 0.0121, 1-cos 0.0121) train_acc 94.1 val_acc 90.8
+2026-12-15 08:59:37 | INFO |   ep  30/30 lr 5.48e-06 loss 0.2582 (ce 0.1619, w_cons 0.0120, 1-cos 0.0120) train_acc 95.4 val_acc 92.1
+2026-12-15 08:59:37 | INFO | [seed 2 | adaptive] training 30 epochs (lam=8, weight_source=reliability_train_base)
+2026-12-15 08:59:39 | INFO |   ep   1/30 lr 1.00e-05 loss 0.8871 (ce 0.6940, w_cons 0.0241, 1-cos 0.0272) train_acc 85.5 val_acc 82.9
+2026-12-15 08:59:42 | INFO |   ep   5/30 lr 1.91e-03 loss 0.4503 (ce 0.2860, w_cons 0.0205, 1-cos 0.0228) train_acc 90.8 val_acc 89.5
+2026-12-15 08:59:47 | INFO |   ep  10/30 lr 1.59e-03 loss 0.3333 (ce 0.2164, w_cons 0.0146, 1-cos 0.0162) train_acc 93.4 val_acc 89.5
+2026-12-15 08:59:52 | INFO |   ep  15/30 lr 1.10e-03 loss 0.2941 (ce 0.1958, w_cons 0.0123, 1-cos 0.0138) train_acc 96.1 val_acc 90.8
+2026-12-15 08:59:57 | INFO |   ep  20/30 lr 5.93e-04 loss 0.2864 (ce 0.1896, w_cons 0.0121, 1-cos 0.0137) train_acc 92.8 val_acc 90.8
+2026-12-15 09:00:02 | INFO |   ep  25/30 lr 1.91e-04 loss 0.2853 (ce 0.1919, w_cons 0.0117, 1-cos 0.0132) train_acc 94.7 val_acc 92.1
+2026-12-15 09:00:07 | INFO |   ep  30/30 lr 5.48e-06 loss 0.2526 (ce 0.1595, w_cons 0.0116, 1-cos 0.0132) train_acc 96.1 val_acc 92.1
+2026-12-15 09:00:07 | INFO | [seed 2 | shuffled] training 30 epochs (lam=8, weight_source=shuffled_train_base)
+2026-12-15 09:00:09 | INFO |   ep   1/30 lr 1.00e-05 loss 0.9154 (ce 0.6940, w_cons 0.0277, 1-cos 0.0272) train_acc 85.5 val_acc 82.9
+2026-12-15 09:00:13 | INFO |   ep   5/30 lr 1.91e-03 loss 0.4659 (ce 0.2863, w_cons 0.0225, 1-cos 0.0222) train_acc 90.8 val_acc 89.5
+2026-12-15 09:00:18 | INFO |   ep  10/30 lr 1.59e-03 loss 0.3395 (ce 0.2210, w_cons 0.0148, 1-cos 0.0147) train_acc 93.4 val_acc 90.8
+2026-12-15 09:00:23 | INFO |   ep  15/30 lr 1.10e-03 loss 0.3004 (ce 0.1986, w_cons 0.0127, 1-cos 0.0127) train_acc 96.1 val_acc 90.8
+2026-12-15 09:00:28 | INFO |   ep  20/30 lr 5.93e-04 loss 0.2960 (ce 0.1978, w_cons 0.0123, 1-cos 0.0122) train_acc 92.8 val_acc 90.8
+2026-12-15 09:00:33 | INFO |   ep  25/30 lr 1.91e-04 loss 0.2927 (ce 0.1963, w_cons 0.0120, 1-cos 0.0120) train_acc 94.1 val_acc 90.8
+2026-12-15 09:00:38 | INFO |   ep  30/30 lr 5.48e-06 loss 0.2605 (ce 0.1647, w_cons 0.0120, 1-cos 0.0120) train_acc 95.4 val_acc 90.8
+2026-12-15 09:00:38 | INFO | ----------------------------------------------------------------------------
+2026-12-15 09:00:38 | INFO | [seed 3] Stage 1: Preparing base train/val features (test set untouched)
+2026-12-15 09:00:38 | INFO | pets: 37 classes | train 2944 | val 736 | test 3669 | split=oxford_official+val20
+2026-12-15 09:00:38 | INFO | [pets] K=8 seed=3 | base classes 19 / new classes 18 | train(base) 152 | val(base) 76 | test base 1881 / new 1788 | split=oxford_official+val20
+2026-12-15 09:00:38 | INFO | encoding 102 images x 8 view(s) [train] -> v2_pets_ViT-B-16_train8_0af182004445.pt
+2026-12-15 09:00:57 | INFO | [seed 3] Reliability estimated in 0.0799s | mean_r=0.8947 low(<0.5)=1/19 w_min=0.4775 w_max=1.1058 all_equal=False
+2026-12-15 09:00:57 | INFO | [seed 3 | coop] training 30 epochs (lam=0, weight_source=none)
+2026-12-15 09:00:58 | INFO |   ep   1/30 lr 1.00e-05 loss 0.6569 (ce 0.6569, w_cons 0.0272, 1-cos 0.0272) train_acc 85.5 val_acc 81.6
+2026-12-15 09:01:02 | INFO |   ep   5/30 lr 1.91e-03 loss 0.1662 (ce 0.1662, w_cons 0.1440, 1-cos 0.1440) train_acc 94.7 val_acc 89.5
+2026-12-15 09:01:07 | INFO |   ep  10/30 lr 1.59e-03 loss 0.1126 (ce 0.1126, w_cons 0.1973, 1-cos 0.1973) train_acc 98.0 val_acc 89.5
+2026-12-15 09:01:12 | INFO |   ep  15/30 lr 1.10e-03 loss 0.0797 (ce 0.0797, w_cons 0.1730, 1-cos 0.1730) train_acc 98.7 val_acc 90.8
+2026-12-15 09:01:17 | INFO |   ep  20/30 lr 5.93e-04 loss 0.0634 (ce 0.0634, w_cons 0.2147, 1-cos 0.2147) train_acc 99.3 val_acc 90.8
+2026-12-15 09:01:22 | INFO |   ep  25/30 lr 1.91e-04 loss 0.0645 (ce 0.0645, w_cons 0.2162, 1-cos 0.2162) train_acc 100.0 val_acc 92.1
+2026-12-15 09:01:27 | INFO |   ep  30/30 lr 5.48e-06 loss 0.0568 (ce 0.0568, w_cons 0.2159, 1-cos 0.2159) train_acc 100.0 val_acc 92.1
+2026-12-15 09:01:27 | INFO | [seed 3 | fixed] training 30 epochs (lam=8, weight_source=uniform)
+2026-12-15 09:01:28 | INFO |   ep   1/30 lr 1.00e-05 loss 0.8735 (ce 0.6563, w_cons 0.0272, 1-cos 0.0272) train_acc 85.5 val_acc 81.6
+2026-12-15 09:01:31 | INFO |   ep   5/30 lr 1.91e-03 loss 0.3959 (ce 0.2239, w_cons 0.0215, 1-cos 0.0215) train_acc 92.8 val_acc 90.8
+2026-12-15 09:01:37 | INFO |   ep  10/30 lr 1.59e-03 loss 0.3058 (ce 0.1974, w_cons 0.0135, 1-cos 0.0135) train_acc 94.1 val_acc 90.8
+2026-12-15 09:01:41 | INFO |   ep  15/30 lr 1.10e-03 loss 0.2649 (ce 0.1708, w_cons 0.0118, 1-cos 0.0118) train_acc 94.7 val_acc 88.2
+2026-12-15 09:01:46 | INFO |   ep  20/30 lr 5.93e-04 loss 0.2681 (ce 0.1795, w_cons 0.0111, 1-cos 0.0111) train_acc 94.7 val_acc 86.8
+2026-12-15 09:01:51 | INFO |   ep  25/30 lr 1.91e-04 loss 0.2758 (ce 0.1889, w_cons 0.0109, 1-cos 0.0109) train_acc 94.7 val_acc 88.2
+2026-12-15 09:01:56 | INFO |   ep  30/30 lr 5.48e-06 loss 0.2624 (ce 0.1758, w_cons 0.0108, 1-cos 0.0108) train_acc 95.4 val_acc 88.2
+2026-12-15 09:01:56 | INFO | [seed 3 | adaptive] training 30 epochs (lam=8, weight_source=reliability_train_base)
+2026-12-15 09:01:57 | INFO |   ep   1/30 lr 1.00e-05 loss 0.8602 (ce 0.6563, w_cons 0.0255, 1-cos 0.0272) train_acc 85.5 val_acc 81.6
+2026-12-15 09:02:01 | INFO |   ep   5/30 lr 1.91e-03 loss 0.3893 (ce 0.2215, w_cons 0.0210, 1-cos 0.0226) train_acc 92.1 val_acc 89.5
+2026-12-15 09:02:05 | INFO |   ep  10/30 lr 1.59e-03 loss 0.3020 (ce 0.1965, w_cons 0.0132, 1-cos 0.0140) train_acc 94.1 val_acc 90.8
+2026-12-15 09:02:10 | INFO |   ep  15/30 lr 1.10e-03 loss 0.2616 (ce 0.1697, w_cons 0.0115, 1-cos 0.0123) train_acc 95.4 val_acc 88.2
+2026-12-15 09:02:15 | INFO |   ep  20/30 lr 5.93e-04 loss 0.2649 (ce 0.1783, w_cons 0.0108, 1-cos 0.0117) train_acc 94.7 val_acc 86.8
+2026-12-15 09:02:20 | INFO |   ep  25/30 lr 1.91e-04 loss 0.2719 (ce 0.1870, w_cons 0.0106, 1-cos 0.0114) train_acc 94.7 val_acc 86.8
+2026-12-15 09:02:25 | INFO |   ep  30/30 lr 5.48e-06 loss 0.2586 (ce 0.1741, w_cons 0.0106, 1-cos 0.0114) train_acc 94.7 val_acc 86.8
+2026-12-15 09:02:25 | INFO | [seed 3 | shuffled] training 30 epochs (lam=8, weight_source=shuffled_train_base)
+2026-12-15 09:02:26 | INFO |   ep   1/30 lr 1.00e-05 loss 0.8773 (ce 0.6563, w_cons 0.0276, 1-cos 0.0272) train_acc 85.5 val_acc 81.6
+2026-12-15 09:02:30 | INFO |   ep   5/30 lr 1.91e-03 loss 0.3969 (ce 0.2240, w_cons 0.0216, 1-cos 0.0215) train_acc 92.8 val_acc 90.8
+2026-12-15 09:02:35 | INFO |   ep  10/30 lr 1.59e-03 loss 0.3054 (ce 0.1968, w_cons 0.0136, 1-cos 0.0135) train_acc 93.4 val_acc 88.2
+2026-12-15 09:02:40 | INFO |   ep  15/30 lr 1.10e-03 loss 0.2651 (ce 0.1708, w_cons 0.0118, 1-cos 0.0117) train_acc 94.7 val_acc 88.2
+2026-12-15 09:02:45 | INFO |   ep  20/30 lr 5.93e-04 loss 0.2684 (ce 0.1800, w_cons 0.0111, 1-cos 0.0110) train_acc 94.7 val_acc 86.8
+2026-12-15 09:02:50 | INFO |   ep  25/30 lr 1.91e-04 loss 0.2756 (ce 0.1887, w_cons 0.0109, 1-cos 0.0108) train_acc 94.1 val_acc 88.2
+2026-12-15 09:02:54 | INFO |   ep  30/30 lr 5.48e-06 loss 0.2623 (ce 0.1758, w_cons 0.0108, 1-cos 0.0107) train_acc 95.4 val_acc 88.2
+2026-12-15 09:02:54 | INFO | ============================================================================
+2026-12-15 09:02:54 | INFO | Stage 2: Unified test evaluation on frozen checkpoints
+2026-12-15 09:02:55 | INFO | [eval seed 1 | zero    ] Base  91.33% (1718/1881) | New  97.15% (1737/1788) | HM  94.15%
+2026-12-15 09:02:55 | INFO | [eval seed 1 | coop    ] Base  95.00% (1787/1881) | New  96.42% (1724/1788) | HM  95.71%
+2026-12-15 09:02:55 | INFO | [eval seed 1 | fixed   ] Base  94.58% (1779/1881) | New  97.37% (1741/1788) | HM  95.95%
+2026-12-15 09:02:56 | INFO | [eval seed 1 | adaptive] Base  94.63% (1780/1881) | New  97.32% (1740/1788) | HM  95.95%
+2026-12-15 09:02:56 | INFO | [eval seed 1 | shuffled] Base  94.58% (1779/1881) | New  97.37% (1741/1788) | HM  95.95%
+2026-12-15 09:02:56 | INFO | [eval seed 1 | fusion  ] Base  94.68% (1781/1881) | New  97.87% (1750/1788) | HM  96.25%
+2026-12-15 09:02:56 | INFO | [eval seed 2 | zero    ] Base  91.33% (1718/1881) | New  97.15% (1737/1788) | HM  94.15%
+2026-12-15 09:02:56 | INFO | [eval seed 2 | coop    ] Base  94.10% (1770/1881) | New  96.59% (1727/1788) | HM  95.33%
+2026-12-15 09:02:56 | INFO | [eval seed 2 | fixed   ] Base  95.22% (1791/1881) | New  97.26% (1739/1788) | HM  96.23%
+2026-12-15 09:02:56 | INFO | [eval seed 2 | adaptive] Base  94.95% (1786/1881) | New  97.37% (1741/1788) | HM  96.15%
+2026-12-15 09:02:56 | INFO | [eval seed 2 | shuffled] Base  95.16% (1790/1881) | New  97.26% (1739/1788) | HM  96.20%
+2026-12-15 09:02:56 | INFO | [eval seed 2 | fusion  ] Base  95.06% (1788/1881) | New  96.98% (1734/1788) | HM  96.01%
+2026-12-15 09:02:56 | INFO | [eval seed 3 | zero    ] Base  91.33% (1718/1881) | New  97.15% (1737/1788) | HM  94.15%
+2026-12-15 09:02:56 | INFO | [eval seed 3 | coop    ] Base  95.43% (1795/1881) | New  96.25% (1721/1788) | HM  95.84%
+2026-12-15 09:02:57 | INFO | [eval seed 3 | fixed   ] Base  94.74% (1782/1881) | New  97.71% (1747/1788) | HM  96.20%
+2026-12-15 09:02:57 | INFO | [eval seed 3 | adaptive] Base  94.79% (1783/1881) | New  97.54% (1744/1788) | HM  96.14%
+2026-12-15 09:02:57 | INFO | [eval seed 3 | shuffled] Base  94.84% (1784/1881) | New  97.71% (1747/1788) | HM  96.25%
+2026-12-15 09:02:57 | INFO | [eval seed 3 | fusion  ] Base  95.11% (1789/1881) | New  97.43% (1742/1788) | HM  96.25%
+2026-12-15 09:02:57 | INFO | Completed FSCLIP V2 run -> outputs/v2/pets_k8

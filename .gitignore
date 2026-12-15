@@ -1,9 +1,13 @@
-# raw data, feature cache and model weights are never committed
+# raw data, feature cache, backbone weights, smoke runs, and temp state are never committed
 data/
 cache/
 outputs/ckpt/
 outputs/demo/*/*.pt
+outputs/smoke/
+outputs/v2/*/_state/
 __pycache__/
 *.pyc
+.pytest_cache/
+.venv/
 .DS_Store
-# logs / results / figures under outputs/ ARE committed as verifiable evidence
+# verifiable V2 logs, metrics, plots, per-image predictions, and lightweight prompt checkpoints ARE committed

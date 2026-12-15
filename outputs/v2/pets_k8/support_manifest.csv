@@ -1,0 +1,685 @@
+seed,split,image_id,label,classname
+1,train_base,oxford-iiit-pet/images/Abyssinian_121.jpg,0,abyssinian
+1,train_base,oxford-iiit-pet/images/Abyssinian_184.jpg,0,abyssinian
+1,train_base,oxford-iiit-pet/images/Abyssinian_111.jpg,0,abyssinian
+1,train_base,oxford-iiit-pet/images/Abyssinian_135.jpg,0,abyssinian
+1,train_base,oxford-iiit-pet/images/Abyssinian_119.jpg,0,abyssinian
+1,train_base,oxford-iiit-pet/images/Abyssinian_174.jpg,0,abyssinian
+1,train_base,oxford-iiit-pet/images/Abyssinian_167.jpg,0,abyssinian
+1,train_base,oxford-iiit-pet/images/Abyssinian_17.jpg,0,abyssinian
+1,train_base,oxford-iiit-pet/images/american_bulldog_153.jpg,1,american bulldog
+1,train_base,oxford-iiit-pet/images/american_bulldog_128.jpg,1,american bulldog
+1,train_base,oxford-iiit-pet/images/american_bulldog_111.jpg,1,american bulldog
+1,train_base,oxford-iiit-pet/images/american_bulldog_179.jpg,1,american bulldog
+1,train_base,oxford-iiit-pet/images/american_bulldog_102.jpg,1,american bulldog
+1,train_base,oxford-iiit-pet/images/american_bulldog_158.jpg,1,american bulldog
+1,train_base,oxford-iiit-pet/images/american_bulldog_168.jpg,1,american bulldog
+1,train_base,oxford-iiit-pet/images/american_bulldog_10.jpg,1,american bulldog
+1,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_163.jpg,2,american pit bull terrier
+1,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_14.jpg,2,american pit bull terrier
+1,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_135.jpg,2,american pit bull terrier
+1,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_186.jpg,2,american pit bull terrier
+1,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_118.jpg,2,american pit bull terrier
+1,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_146.jpg,2,american pit bull terrier
+1,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_104.jpg,2,american pit bull terrier
+1,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_101.jpg,2,american pit bull terrier
+1,train_base,oxford-iiit-pet/images/basset_hound_104.jpg,3,basset hound
+1,train_base,oxford-iiit-pet/images/basset_hound_180.jpg,3,basset hound
+1,train_base,oxford-iiit-pet/images/basset_hound_100.jpg,3,basset hound
+1,train_base,oxford-iiit-pet/images/basset_hound_158.jpg,3,basset hound
+1,train_base,oxford-iiit-pet/images/basset_hound_130.jpg,3,basset hound
+1,train_base,oxford-iiit-pet/images/basset_hound_164.jpg,3,basset hound
+1,train_base,oxford-iiit-pet/images/basset_hound_190.jpg,3,basset hound
+1,train_base,oxford-iiit-pet/images/basset_hound_178.jpg,3,basset hound
+1,train_base,oxford-iiit-pet/images/beagle_128.jpg,4,beagle
+1,train_base,oxford-iiit-pet/images/beagle_165.jpg,4,beagle
+1,train_base,oxford-iiit-pet/images/beagle_171.jpg,4,beagle
+1,train_base,oxford-iiit-pet/images/beagle_185.jpg,4,beagle
+1,train_base,oxford-iiit-pet/images/beagle_13.jpg,4,beagle
+1,train_base,oxford-iiit-pet/images/beagle_151.jpg,4,beagle
+1,train_base,oxford-iiit-pet/images/beagle_190.jpg,4,beagle
+1,train_base,oxford-iiit-pet/images/beagle_194.jpg,4,beagle
+1,train_base,oxford-iiit-pet/images/Bengal_168.jpg,5,bengal
+1,train_base,oxford-iiit-pet/images/Bengal_144.jpg,5,bengal
+1,train_base,oxford-iiit-pet/images/Bengal_101.jpg,5,bengal
+1,train_base,oxford-iiit-pet/images/Bengal_161.jpg,5,bengal
+1,train_base,oxford-iiit-pet/images/Bengal_183.jpg,5,bengal
+1,train_base,oxford-iiit-pet/images/Bengal_113.jpg,5,bengal
+1,train_base,oxford-iiit-pet/images/Bengal_125.jpg,5,bengal
+1,train_base,oxford-iiit-pet/images/Bengal_190.jpg,5,bengal
+1,train_base,oxford-iiit-pet/images/Birman_12.jpg,6,birman
+1,train_base,oxford-iiit-pet/images/Birman_150.jpg,6,birman
+1,train_base,oxford-iiit-pet/images/Birman_175.jpg,6,birman
+1,train_base,oxford-iiit-pet/images/Birman_162.jpg,6,birman
+1,train_base,oxford-iiit-pet/images/Birman_188.jpg,6,birman
+1,train_base,oxford-iiit-pet/images/Birman_129.jpg,6,birman
+1,train_base,oxford-iiit-pet/images/Birman_145.jpg,6,birman
+1,train_base,oxford-iiit-pet/images/Birman_143.jpg,6,birman
+1,train_base,oxford-iiit-pet/images/Bombay_194.jpg,7,bombay
+1,train_base,oxford-iiit-pet/images/Bombay_18.jpg,7,bombay
+1,train_base,oxford-iiit-pet/images/Bombay_180.jpg,7,bombay
+1,train_base,oxford-iiit-pet/images/Bombay_160.jpg,7,bombay
+1,train_base,oxford-iiit-pet/images/Bombay_102.jpg,7,bombay
+1,train_base,oxford-iiit-pet/images/Bombay_177.jpg,7,bombay
+1,train_base,oxford-iiit-pet/images/Bombay_135.jpg,7,bombay
+1,train_base,oxford-iiit-pet/images/Bombay_162.jpg,7,bombay
+1,train_base,oxford-iiit-pet/images/boxer_155.jpg,8,boxer
+1,train_base,oxford-iiit-pet/images/boxer_122.jpg,8,boxer
+1,train_base,oxford-iiit-pet/images/boxer_149.jpg,8,boxer
+1,train_base,oxford-iiit-pet/images/boxer_177.jpg,8,boxer
+1,train_base,oxford-iiit-pet/images/boxer_15.jpg,8,boxer
+1,train_base,oxford-iiit-pet/images/boxer_111.jpg,8,boxer
+1,train_base,oxford-iiit-pet/images/boxer_159.jpg,8,boxer
+1,train_base,oxford-iiit-pet/images/boxer_17.jpg,8,boxer
+1,train_base,oxford-iiit-pet/images/British_Shorthair_113.jpg,9,british shorthair
+1,train_base,oxford-iiit-pet/images/British_Shorthair_122.jpg,9,british shorthair
+1,train_base,oxford-iiit-pet/images/British_Shorthair_189.jpg,9,british shorthair
+1,train_base,oxford-iiit-pet/images/British_Shorthair_166.jpg,9,british shorthair
+1,train_base,oxford-iiit-pet/images/British_Shorthair_163.jpg,9,british shorthair
+1,train_base,oxford-iiit-pet/images/British_Shorthair_184.jpg,9,british shorthair
+1,train_base,oxford-iiit-pet/images/British_Shorthair_102.jpg,9,british shorthair
+1,train_base,oxford-iiit-pet/images/British_Shorthair_182.jpg,9,british shorthair
+1,train_base,oxford-iiit-pet/images/chihuahua_105.jpg,10,chihuahua
+1,train_base,oxford-iiit-pet/images/chihuahua_145.jpg,10,chihuahua
+1,train_base,oxford-iiit-pet/images/chihuahua_184.jpg,10,chihuahua
+1,train_base,oxford-iiit-pet/images/chihuahua_183.jpg,10,chihuahua
+1,train_base,oxford-iiit-pet/images/chihuahua_156.jpg,10,chihuahua
+1,train_base,oxford-iiit-pet/images/chihuahua_126.jpg,10,chihuahua
+1,train_base,oxford-iiit-pet/images/chihuahua_185.jpg,10,chihuahua
+1,train_base,oxford-iiit-pet/images/chihuahua_170.jpg,10,chihuahua
+1,train_base,oxford-iiit-pet/images/Egyptian_Mau_133.jpg,11,egyptian mau
+1,train_base,oxford-iiit-pet/images/Egyptian_Mau_100.jpg,11,egyptian mau
+1,train_base,oxford-iiit-pet/images/Egyptian_Mau_13.jpg,11,egyptian mau
+1,train_base,oxford-iiit-pet/images/Egyptian_Mau_192.jpg,11,egyptian mau
+1,train_base,oxford-iiit-pet/images/Egyptian_Mau_197.jpg,11,egyptian mau
+1,train_base,oxford-iiit-pet/images/Egyptian_Mau_164.jpg,11,egyptian mau
+1,train_base,oxford-iiit-pet/images/Egyptian_Mau_187.jpg,11,egyptian mau
+1,train_base,oxford-iiit-pet/images/Egyptian_Mau_155.jpg,11,egyptian mau
+1,train_base,oxford-iiit-pet/images/english_cocker_spaniel_186.jpg,12,english cocker spaniel
+1,train_base,oxford-iiit-pet/images/english_cocker_spaniel_145.jpg,12,english cocker spaniel
+1,train_base,oxford-iiit-pet/images/english_cocker_spaniel_165.jpg,12,english cocker spaniel
+1,train_base,oxford-iiit-pet/images/english_cocker_spaniel_134.jpg,12,english cocker spaniel
+1,train_base,oxford-iiit-pet/images/english_cocker_spaniel_183.jpg,12,english cocker spaniel
+1,train_base,oxford-iiit-pet/images/english_cocker_spaniel_10.jpg,12,english cocker spaniel
+1,train_base,oxford-iiit-pet/images/english_cocker_spaniel_150.jpg,12,english cocker spaniel
+1,train_base,oxford-iiit-pet/images/english_cocker_spaniel_174.jpg,12,english cocker spaniel
+1,train_base,oxford-iiit-pet/images/english_setter_118.jpg,13,english setter
+1,train_base,oxford-iiit-pet/images/english_setter_177.jpg,13,english setter
+1,train_base,oxford-iiit-pet/images/english_setter_181.jpg,13,english setter
+1,train_base,oxford-iiit-pet/images/english_setter_128.jpg,13,english setter
+1,train_base,oxford-iiit-pet/images/english_setter_160.jpg,13,english setter
+1,train_base,oxford-iiit-pet/images/english_setter_108.jpg,13,english setter
+1,train_base,oxford-iiit-pet/images/english_setter_169.jpg,13,english setter
+1,train_base,oxford-iiit-pet/images/english_setter_150.jpg,13,english setter
+1,train_base,oxford-iiit-pet/images/german_shorthaired_181.jpg,14,german shorthaired
+1,train_base,oxford-iiit-pet/images/german_shorthaired_179.jpg,14,german shorthaired
+1,train_base,oxford-iiit-pet/images/german_shorthaired_125.jpg,14,german shorthaired
+1,train_base,oxford-iiit-pet/images/german_shorthaired_171.jpg,14,german shorthaired
+1,train_base,oxford-iiit-pet/images/german_shorthaired_158.jpg,14,german shorthaired
+1,train_base,oxford-iiit-pet/images/german_shorthaired_17.jpg,14,german shorthaired
+1,train_base,oxford-iiit-pet/images/german_shorthaired_15.jpg,14,german shorthaired
+1,train_base,oxford-iiit-pet/images/german_shorthaired_160.jpg,14,german shorthaired
+1,train_base,oxford-iiit-pet/images/great_pyrenees_151.jpg,15,great pyrenees
+1,train_base,oxford-iiit-pet/images/great_pyrenees_10.jpg,15,great pyrenees
+1,train_base,oxford-iiit-pet/images/great_pyrenees_177.jpg,15,great pyrenees
+1,train_base,oxford-iiit-pet/images/great_pyrenees_178.jpg,15,great pyrenees
+1,train_base,oxford-iiit-pet/images/great_pyrenees_15.jpg,15,great pyrenees
+1,train_base,oxford-iiit-pet/images/great_pyrenees_167.jpg,15,great pyrenees
+1,train_base,oxford-iiit-pet/images/great_pyrenees_103.jpg,15,great pyrenees
+1,train_base,oxford-iiit-pet/images/great_pyrenees_136.jpg,15,great pyrenees
+1,train_base,oxford-iiit-pet/images/havanese_121.jpg,16,havanese
+1,train_base,oxford-iiit-pet/images/havanese_179.jpg,16,havanese
+1,train_base,oxford-iiit-pet/images/havanese_182.jpg,16,havanese
+1,train_base,oxford-iiit-pet/images/havanese_122.jpg,16,havanese
+1,train_base,oxford-iiit-pet/images/havanese_11.jpg,16,havanese
+1,train_base,oxford-iiit-pet/images/havanese_189.jpg,16,havanese
+1,train_base,oxford-iiit-pet/images/havanese_133.jpg,16,havanese
+1,train_base,oxford-iiit-pet/images/havanese_103.jpg,16,havanese
+1,train_base,oxford-iiit-pet/images/japanese_chin_110.jpg,17,japanese chin
+1,train_base,oxford-iiit-pet/images/japanese_chin_111.jpg,17,japanese chin
+1,train_base,oxford-iiit-pet/images/japanese_chin_101.jpg,17,japanese chin
+1,train_base,oxford-iiit-pet/images/japanese_chin_163.jpg,17,japanese chin
+1,train_base,oxford-iiit-pet/images/japanese_chin_100.jpg,17,japanese chin
+1,train_base,oxford-iiit-pet/images/japanese_chin_140.jpg,17,japanese chin
+1,train_base,oxford-iiit-pet/images/japanese_chin_136.jpg,17,japanese chin
+1,train_base,oxford-iiit-pet/images/japanese_chin_139.jpg,17,japanese chin
+1,train_base,oxford-iiit-pet/images/keeshond_113.jpg,18,keeshond
+1,train_base,oxford-iiit-pet/images/keeshond_122.jpg,18,keeshond
+1,train_base,oxford-iiit-pet/images/keeshond_145.jpg,18,keeshond
+1,train_base,oxford-iiit-pet/images/keeshond_139.jpg,18,keeshond
+1,train_base,oxford-iiit-pet/images/keeshond_107.jpg,18,keeshond
+1,train_base,oxford-iiit-pet/images/keeshond_12.jpg,18,keeshond
+1,train_base,oxford-iiit-pet/images/keeshond_119.jpg,18,keeshond
+1,train_base,oxford-iiit-pet/images/keeshond_132.jpg,18,keeshond
+1,val_base,oxford-iiit-pet/images/Abyssinian_109.jpg,0,abyssinian
+1,val_base,oxford-iiit-pet/images/Abyssinian_185.jpg,0,abyssinian
+1,val_base,oxford-iiit-pet/images/Abyssinian_105.jpg,0,abyssinian
+1,val_base,oxford-iiit-pet/images/Abyssinian_136.jpg,0,abyssinian
+1,val_base,oxford-iiit-pet/images/american_bulldog_123.jpg,1,american bulldog
+1,val_base,oxford-iiit-pet/images/american_bulldog_183.jpg,1,american bulldog
+1,val_base,oxford-iiit-pet/images/american_bulldog_182.jpg,1,american bulldog
+1,val_base,oxford-iiit-pet/images/american_bulldog_200.jpg,1,american bulldog
+1,val_base,oxford-iiit-pet/images/american_pit_bull_terrier_158.jpg,2,american pit bull terrier
+1,val_base,oxford-iiit-pet/images/american_pit_bull_terrier_114.jpg,2,american pit bull terrier
+1,val_base,oxford-iiit-pet/images/american_pit_bull_terrier_108.jpg,2,american pit bull terrier
+1,val_base,oxford-iiit-pet/images/american_pit_bull_terrier_171.jpg,2,american pit bull terrier
+1,val_base,oxford-iiit-pet/images/basset_hound_102.jpg,3,basset hound
+1,val_base,oxford-iiit-pet/images/basset_hound_147.jpg,3,basset hound
+1,val_base,oxford-iiit-pet/images/basset_hound_153.jpg,3,basset hound
+1,val_base,oxford-iiit-pet/images/basset_hound_18.jpg,3,basset hound
+1,val_base,oxford-iiit-pet/images/beagle_174.jpg,4,beagle
+1,val_base,oxford-iiit-pet/images/beagle_145.jpg,4,beagle
+1,val_base,oxford-iiit-pet/images/beagle_143.jpg,4,beagle
+1,val_base,oxford-iiit-pet/images/beagle_134.jpg,4,beagle
+1,val_base,oxford-iiit-pet/images/Bengal_139.jpg,5,bengal
+1,val_base,oxford-iiit-pet/images/Bengal_105.jpg,5,bengal
+1,val_base,oxford-iiit-pet/images/Bengal_175.jpg,5,bengal
+1,val_base,oxford-iiit-pet/images/Bengal_170.jpg,5,bengal
+1,val_base,oxford-iiit-pet/images/Birman_173.jpg,6,birman
+1,val_base,oxford-iiit-pet/images/Birman_107.jpg,6,birman
+1,val_base,oxford-iiit-pet/images/Birman_146.jpg,6,birman
+1,val_base,oxford-iiit-pet/images/Birman_119.jpg,6,birman
+1,val_base,oxford-iiit-pet/images/Bombay_161.jpg,7,bombay
+1,val_base,oxford-iiit-pet/images/Bombay_105.jpg,7,bombay
+1,val_base,oxford-iiit-pet/images/Bombay_170.jpg,7,bombay
+1,val_base,oxford-iiit-pet/images/Bombay_146.jpg,7,bombay
+1,val_base,oxford-iiit-pet/images/boxer_175.jpg,8,boxer
+1,val_base,oxford-iiit-pet/images/boxer_178.jpg,8,boxer
+1,val_base,oxford-iiit-pet/images/boxer_184.jpg,8,boxer
+1,val_base,oxford-iiit-pet/images/boxer_147.jpg,8,boxer
+1,val_base,oxford-iiit-pet/images/British_Shorthair_168.jpg,9,british shorthair
+1,val_base,oxford-iiit-pet/images/British_Shorthair_144.jpg,9,british shorthair
+1,val_base,oxford-iiit-pet/images/British_Shorthair_200.jpg,9,british shorthair
+1,val_base,oxford-iiit-pet/images/British_Shorthair_179.jpg,9,british shorthair
+1,val_base,oxford-iiit-pet/images/chihuahua_135.jpg,10,chihuahua
+1,val_base,oxford-iiit-pet/images/chihuahua_100.jpg,10,chihuahua
+1,val_base,oxford-iiit-pet/images/chihuahua_160.jpg,10,chihuahua
+1,val_base,oxford-iiit-pet/images/chihuahua_116.jpg,10,chihuahua
+1,val_base,oxford-iiit-pet/images/Egyptian_Mau_119.jpg,11,egyptian mau
+1,val_base,oxford-iiit-pet/images/Egyptian_Mau_143.jpg,11,egyptian mau
+1,val_base,oxford-iiit-pet/images/Egyptian_Mau_111.jpg,11,egyptian mau
+1,val_base,oxford-iiit-pet/images/Egyptian_Mau_146.jpg,11,egyptian mau
+1,val_base,oxford-iiit-pet/images/english_cocker_spaniel_180.jpg,12,english cocker spaniel
+1,val_base,oxford-iiit-pet/images/english_cocker_spaniel_170.jpg,12,english cocker spaniel
+1,val_base,oxford-iiit-pet/images/english_cocker_spaniel_188.jpg,12,english cocker spaniel
+1,val_base,oxford-iiit-pet/images/english_cocker_spaniel_15.jpg,12,english cocker spaniel
+1,val_base,oxford-iiit-pet/images/english_setter_15.jpg,13,english setter
+1,val_base,oxford-iiit-pet/images/english_setter_188.jpg,13,english setter
+1,val_base,oxford-iiit-pet/images/english_setter_171.jpg,13,english setter
+1,val_base,oxford-iiit-pet/images/english_setter_173.jpg,13,english setter
+1,val_base,oxford-iiit-pet/images/german_shorthaired_159.jpg,14,german shorthaired
+1,val_base,oxford-iiit-pet/images/german_shorthaired_183.jpg,14,german shorthaired
+1,val_base,oxford-iiit-pet/images/german_shorthaired_108.jpg,14,german shorthaired
+1,val_base,oxford-iiit-pet/images/german_shorthaired_177.jpg,14,german shorthaired
+1,val_base,oxford-iiit-pet/images/great_pyrenees_119.jpg,15,great pyrenees
+1,val_base,oxford-iiit-pet/images/great_pyrenees_148.jpg,15,great pyrenees
+1,val_base,oxford-iiit-pet/images/great_pyrenees_156.jpg,15,great pyrenees
+1,val_base,oxford-iiit-pet/images/great_pyrenees_116.jpg,15,great pyrenees
+1,val_base,oxford-iiit-pet/images/havanese_156.jpg,16,havanese
+1,val_base,oxford-iiit-pet/images/havanese_183.jpg,16,havanese
+1,val_base,oxford-iiit-pet/images/havanese_185.jpg,16,havanese
+1,val_base,oxford-iiit-pet/images/havanese_127.jpg,16,havanese
+1,val_base,oxford-iiit-pet/images/japanese_chin_168.jpg,17,japanese chin
+1,val_base,oxford-iiit-pet/images/japanese_chin_18.jpg,17,japanese chin
+1,val_base,oxford-iiit-pet/images/japanese_chin_112.jpg,17,japanese chin
+1,val_base,oxford-iiit-pet/images/japanese_chin_116.jpg,17,japanese chin
+1,val_base,oxford-iiit-pet/images/keeshond_18.jpg,18,keeshond
+1,val_base,oxford-iiit-pet/images/keeshond_169.jpg,18,keeshond
+1,val_base,oxford-iiit-pet/images/keeshond_166.jpg,18,keeshond
+1,val_base,oxford-iiit-pet/images/keeshond_179.jpg,18,keeshond
+2,train_base,oxford-iiit-pet/images/Abyssinian_11.jpg,0,abyssinian
+2,train_base,oxford-iiit-pet/images/Abyssinian_115.jpg,0,abyssinian
+2,train_base,oxford-iiit-pet/images/Abyssinian_114.jpg,0,abyssinian
+2,train_base,oxford-iiit-pet/images/Abyssinian_153.jpg,0,abyssinian
+2,train_base,oxford-iiit-pet/images/Abyssinian_125.jpg,0,abyssinian
+2,train_base,oxford-iiit-pet/images/Abyssinian_144.jpg,0,abyssinian
+2,train_base,oxford-iiit-pet/images/Abyssinian_135.jpg,0,abyssinian
+2,train_base,oxford-iiit-pet/images/Abyssinian_130.jpg,0,abyssinian
+2,train_base,oxford-iiit-pet/images/american_bulldog_197.jpg,1,american bulldog
+2,train_base,oxford-iiit-pet/images/american_bulldog_103.jpg,1,american bulldog
+2,train_base,oxford-iiit-pet/images/american_bulldog_193.jpg,1,american bulldog
+2,train_base,oxford-iiit-pet/images/american_bulldog_120.jpg,1,american bulldog
+2,train_base,oxford-iiit-pet/images/american_bulldog_168.jpg,1,american bulldog
+2,train_base,oxford-iiit-pet/images/american_bulldog_16.jpg,1,american bulldog
+2,train_base,oxford-iiit-pet/images/american_bulldog_184.jpg,1,american bulldog
+2,train_base,oxford-iiit-pet/images/american_bulldog_152.jpg,1,american bulldog
+2,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_178.jpg,2,american pit bull terrier
+2,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_162.jpg,2,american pit bull terrier
+2,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_172.jpg,2,american pit bull terrier
+2,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_14.jpg,2,american pit bull terrier
+2,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_106.jpg,2,american pit bull terrier
+2,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_104.jpg,2,american pit bull terrier
+2,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_152.jpg,2,american pit bull terrier
+2,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_165.jpg,2,american pit bull terrier
+2,train_base,oxford-iiit-pet/images/basset_hound_148.jpg,3,basset hound
+2,train_base,oxford-iiit-pet/images/basset_hound_158.jpg,3,basset hound
+2,train_base,oxford-iiit-pet/images/basset_hound_164.jpg,3,basset hound
+2,train_base,oxford-iiit-pet/images/basset_hound_178.jpg,3,basset hound
+2,train_base,oxford-iiit-pet/images/basset_hound_122.jpg,3,basset hound
+2,train_base,oxford-iiit-pet/images/basset_hound_182.jpg,3,basset hound
+2,train_base,oxford-iiit-pet/images/basset_hound_123.jpg,3,basset hound
+2,train_base,oxford-iiit-pet/images/basset_hound_133.jpg,3,basset hound
+2,train_base,oxford-iiit-pet/images/beagle_13.jpg,4,beagle
+2,train_base,oxford-iiit-pet/images/beagle_103.jpg,4,beagle
+2,train_base,oxford-iiit-pet/images/beagle_122.jpg,4,beagle
+2,train_base,oxford-iiit-pet/images/beagle_148.jpg,4,beagle
+2,train_base,oxford-iiit-pet/images/beagle_192.jpg,4,beagle
+2,train_base,oxford-iiit-pet/images/beagle_118.jpg,4,beagle
+2,train_base,oxford-iiit-pet/images/beagle_176.jpg,4,beagle
+2,train_base,oxford-iiit-pet/images/beagle_188.jpg,4,beagle
+2,train_base,oxford-iiit-pet/images/Bengal_154.jpg,5,bengal
+2,train_base,oxford-iiit-pet/images/Bengal_176.jpg,5,bengal
+2,train_base,oxford-iiit-pet/images/Bengal_183.jpg,5,bengal
+2,train_base,oxford-iiit-pet/images/Bengal_125.jpg,5,bengal
+2,train_base,oxford-iiit-pet/images/Bengal_167.jpg,5,bengal
+2,train_base,oxford-iiit-pet/images/Bengal_161.jpg,5,bengal
+2,train_base,oxford-iiit-pet/images/Bengal_179.jpg,5,bengal
+2,train_base,oxford-iiit-pet/images/Bengal_191.jpg,5,bengal
+2,train_base,oxford-iiit-pet/images/Birman_185.jpg,6,birman
+2,train_base,oxford-iiit-pet/images/Birman_153.jpg,6,birman
+2,train_base,oxford-iiit-pet/images/Birman_154.jpg,6,birman
+2,train_base,oxford-iiit-pet/images/Birman_165.jpg,6,birman
+2,train_base,oxford-iiit-pet/images/Birman_125.jpg,6,birman
+2,train_base,oxford-iiit-pet/images/Birman_16.jpg,6,birman
+2,train_base,oxford-iiit-pet/images/Birman_167.jpg,6,birman
+2,train_base,oxford-iiit-pet/images/Birman_178.jpg,6,birman
+2,train_base,oxford-iiit-pet/images/Bombay_135.jpg,7,bombay
+2,train_base,oxford-iiit-pet/images/Bombay_179.jpg,7,bombay
+2,train_base,oxford-iiit-pet/images/Bombay_139.jpg,7,bombay
+2,train_base,oxford-iiit-pet/images/Bombay_18.jpg,7,bombay
+2,train_base,oxford-iiit-pet/images/Bombay_180.jpg,7,bombay
+2,train_base,oxford-iiit-pet/images/Bombay_181.jpg,7,bombay
+2,train_base,oxford-iiit-pet/images/Bombay_154.jpg,7,bombay
+2,train_base,oxford-iiit-pet/images/Bombay_174.jpg,7,bombay
+2,train_base,oxford-iiit-pet/images/boxer_161.jpg,8,boxer
+2,train_base,oxford-iiit-pet/images/boxer_146.jpg,8,boxer
+2,train_base,oxford-iiit-pet/images/boxer_18.jpg,8,boxer
+2,train_base,oxford-iiit-pet/images/boxer_179.jpg,8,boxer
+2,train_base,oxford-iiit-pet/images/boxer_160.jpg,8,boxer
+2,train_base,oxford-iiit-pet/images/boxer_164.jpg,8,boxer
+2,train_base,oxford-iiit-pet/images/boxer_129.jpg,8,boxer
+2,train_base,oxford-iiit-pet/images/boxer_143.jpg,8,boxer
+2,train_base,oxford-iiit-pet/images/British_Shorthair_123.jpg,9,british shorthair
+2,train_base,oxford-iiit-pet/images/British_Shorthair_209.jpg,9,british shorthair
+2,train_base,oxford-iiit-pet/images/British_Shorthair_148.jpg,9,british shorthair
+2,train_base,oxford-iiit-pet/images/British_Shorthair_183.jpg,9,british shorthair
+2,train_base,oxford-iiit-pet/images/British_Shorthair_155.jpg,9,british shorthair
+2,train_base,oxford-iiit-pet/images/British_Shorthair_153.jpg,9,british shorthair
+2,train_base,oxford-iiit-pet/images/British_Shorthair_186.jpg,9,british shorthair
+2,train_base,oxford-iiit-pet/images/British_Shorthair_197.jpg,9,british shorthair
+2,train_base,oxford-iiit-pet/images/chihuahua_172.jpg,10,chihuahua
+2,train_base,oxford-iiit-pet/images/chihuahua_170.jpg,10,chihuahua
+2,train_base,oxford-iiit-pet/images/chihuahua_184.jpg,10,chihuahua
+2,train_base,oxford-iiit-pet/images/chihuahua_159.jpg,10,chihuahua
+2,train_base,oxford-iiit-pet/images/chihuahua_145.jpg,10,chihuahua
+2,train_base,oxford-iiit-pet/images/chihuahua_131.jpg,10,chihuahua
+2,train_base,oxford-iiit-pet/images/chihuahua_169.jpg,10,chihuahua
+2,train_base,oxford-iiit-pet/images/chihuahua_171.jpg,10,chihuahua
+2,train_base,oxford-iiit-pet/images/Egyptian_Mau_16.jpg,11,egyptian mau
+2,train_base,oxford-iiit-pet/images/Egyptian_Mau_110.jpg,11,egyptian mau
+2,train_base,oxford-iiit-pet/images/Egyptian_Mau_154.jpg,11,egyptian mau
+2,train_base,oxford-iiit-pet/images/Egyptian_Mau_100.jpg,11,egyptian mau
+2,train_base,oxford-iiit-pet/images/Egyptian_Mau_128.jpg,11,egyptian mau
+2,train_base,oxford-iiit-pet/images/Egyptian_Mau_116.jpg,11,egyptian mau
+2,train_base,oxford-iiit-pet/images/Egyptian_Mau_107.jpg,11,egyptian mau
+2,train_base,oxford-iiit-pet/images/Egyptian_Mau_106.jpg,11,egyptian mau
+2,train_base,oxford-iiit-pet/images/english_cocker_spaniel_134.jpg,12,english cocker spaniel
+2,train_base,oxford-iiit-pet/images/english_cocker_spaniel_189.jpg,12,english cocker spaniel
+2,train_base,oxford-iiit-pet/images/english_cocker_spaniel_13.jpg,12,english cocker spaniel
+2,train_base,oxford-iiit-pet/images/english_cocker_spaniel_112.jpg,12,english cocker spaniel
+2,train_base,oxford-iiit-pet/images/english_cocker_spaniel_175.jpg,12,english cocker spaniel
+2,train_base,oxford-iiit-pet/images/english_cocker_spaniel_117.jpg,12,english cocker spaniel
+2,train_base,oxford-iiit-pet/images/english_cocker_spaniel_190.jpg,12,english cocker spaniel
+2,train_base,oxford-iiit-pet/images/english_cocker_spaniel_131.jpg,12,english cocker spaniel
+2,train_base,oxford-iiit-pet/images/english_setter_128.jpg,13,english setter
+2,train_base,oxford-iiit-pet/images/english_setter_108.jpg,13,english setter
+2,train_base,oxford-iiit-pet/images/english_setter_160.jpg,13,english setter
+2,train_base,oxford-iiit-pet/images/english_setter_103.jpg,13,english setter
+2,train_base,oxford-iiit-pet/images/english_setter_189.jpg,13,english setter
+2,train_base,oxford-iiit-pet/images/english_setter_150.jpg,13,english setter
+2,train_base,oxford-iiit-pet/images/english_setter_184.jpg,13,english setter
+2,train_base,oxford-iiit-pet/images/english_setter_123.jpg,13,english setter
+2,train_base,oxford-iiit-pet/images/german_shorthaired_131.jpg,14,german shorthaired
+2,train_base,oxford-iiit-pet/images/german_shorthaired_102.jpg,14,german shorthaired
+2,train_base,oxford-iiit-pet/images/german_shorthaired_110.jpg,14,german shorthaired
+2,train_base,oxford-iiit-pet/images/german_shorthaired_115.jpg,14,german shorthaired
+2,train_base,oxford-iiit-pet/images/german_shorthaired_109.jpg,14,german shorthaired
+2,train_base,oxford-iiit-pet/images/german_shorthaired_189.jpg,14,german shorthaired
+2,train_base,oxford-iiit-pet/images/german_shorthaired_104.jpg,14,german shorthaired
+2,train_base,oxford-iiit-pet/images/german_shorthaired_101.jpg,14,german shorthaired
+2,train_base,oxford-iiit-pet/images/great_pyrenees_154.jpg,15,great pyrenees
+2,train_base,oxford-iiit-pet/images/great_pyrenees_139.jpg,15,great pyrenees
+2,train_base,oxford-iiit-pet/images/great_pyrenees_121.jpg,15,great pyrenees
+2,train_base,oxford-iiit-pet/images/great_pyrenees_126.jpg,15,great pyrenees
+2,train_base,oxford-iiit-pet/images/great_pyrenees_129.jpg,15,great pyrenees
+2,train_base,oxford-iiit-pet/images/great_pyrenees_175.jpg,15,great pyrenees
+2,train_base,oxford-iiit-pet/images/great_pyrenees_10.jpg,15,great pyrenees
+2,train_base,oxford-iiit-pet/images/great_pyrenees_158.jpg,15,great pyrenees
+2,train_base,oxford-iiit-pet/images/havanese_186.jpg,16,havanese
+2,train_base,oxford-iiit-pet/images/havanese_104.jpg,16,havanese
+2,train_base,oxford-iiit-pet/images/havanese_132.jpg,16,havanese
+2,train_base,oxford-iiit-pet/images/havanese_119.jpg,16,havanese
+2,train_base,oxford-iiit-pet/images/havanese_103.jpg,16,havanese
+2,train_base,oxford-iiit-pet/images/havanese_10.jpg,16,havanese
+2,train_base,oxford-iiit-pet/images/havanese_147.jpg,16,havanese
+2,train_base,oxford-iiit-pet/images/havanese_113.jpg,16,havanese
+2,train_base,oxford-iiit-pet/images/japanese_chin_141.jpg,17,japanese chin
+2,train_base,oxford-iiit-pet/images/japanese_chin_149.jpg,17,japanese chin
+2,train_base,oxford-iiit-pet/images/japanese_chin_17.jpg,17,japanese chin
+2,train_base,oxford-iiit-pet/images/japanese_chin_102.jpg,17,japanese chin
+2,train_base,oxford-iiit-pet/images/japanese_chin_145.jpg,17,japanese chin
+2,train_base,oxford-iiit-pet/images/japanese_chin_163.jpg,17,japanese chin
+2,train_base,oxford-iiit-pet/images/japanese_chin_178.jpg,17,japanese chin
+2,train_base,oxford-iiit-pet/images/japanese_chin_104.jpg,17,japanese chin
+2,train_base,oxford-iiit-pet/images/keeshond_133.jpg,18,keeshond
+2,train_base,oxford-iiit-pet/images/keeshond_152.jpg,18,keeshond
+2,train_base,oxford-iiit-pet/images/keeshond_118.jpg,18,keeshond
+2,train_base,oxford-iiit-pet/images/keeshond_162.jpg,18,keeshond
+2,train_base,oxford-iiit-pet/images/keeshond_129.jpg,18,keeshond
+2,train_base,oxford-iiit-pet/images/keeshond_11.jpg,18,keeshond
+2,train_base,oxford-iiit-pet/images/keeshond_141.jpg,18,keeshond
+2,train_base,oxford-iiit-pet/images/keeshond_112.jpg,18,keeshond
+2,val_base,oxford-iiit-pet/images/Abyssinian_100.jpg,0,abyssinian
+2,val_base,oxford-iiit-pet/images/Abyssinian_105.jpg,0,abyssinian
+2,val_base,oxford-iiit-pet/images/Abyssinian_185.jpg,0,abyssinian
+2,val_base,oxford-iiit-pet/images/Abyssinian_146.jpg,0,abyssinian
+2,val_base,oxford-iiit-pet/images/american_bulldog_129.jpg,1,american bulldog
+2,val_base,oxford-iiit-pet/images/american_bulldog_151.jpg,1,american bulldog
+2,val_base,oxford-iiit-pet/images/american_bulldog_144.jpg,1,american bulldog
+2,val_base,oxford-iiit-pet/images/american_bulldog_133.jpg,1,american bulldog
+2,val_base,oxford-iiit-pet/images/american_pit_bull_terrier_182.jpg,2,american pit bull terrier
+2,val_base,oxford-iiit-pet/images/american_pit_bull_terrier_103.jpg,2,american pit bull terrier
+2,val_base,oxford-iiit-pet/images/american_pit_bull_terrier_111.jpg,2,american pit bull terrier
+2,val_base,oxford-iiit-pet/images/american_pit_bull_terrier_166.jpg,2,american pit bull terrier
+2,val_base,oxford-iiit-pet/images/basset_hound_147.jpg,3,basset hound
+2,val_base,oxford-iiit-pet/images/basset_hound_162.jpg,3,basset hound
+2,val_base,oxford-iiit-pet/images/basset_hound_146.jpg,3,basset hound
+2,val_base,oxford-iiit-pet/images/basset_hound_155.jpg,3,basset hound
+2,val_base,oxford-iiit-pet/images/beagle_179.jpg,4,beagle
+2,val_base,oxford-iiit-pet/images/beagle_145.jpg,4,beagle
+2,val_base,oxford-iiit-pet/images/beagle_129.jpg,4,beagle
+2,val_base,oxford-iiit-pet/images/beagle_10.jpg,4,beagle
+2,val_base,oxford-iiit-pet/images/Bengal_140.jpg,5,bengal
+2,val_base,oxford-iiit-pet/images/Bengal_155.jpg,5,bengal
+2,val_base,oxford-iiit-pet/images/Bengal_139.jpg,5,bengal
+2,val_base,oxford-iiit-pet/images/Bengal_15.jpg,5,bengal
+2,val_base,oxford-iiit-pet/images/Birman_149.jpg,6,birman
+2,val_base,oxford-iiit-pet/images/Birman_17.jpg,6,birman
+2,val_base,oxford-iiit-pet/images/Birman_116.jpg,6,birman
+2,val_base,oxford-iiit-pet/images/Birman_173.jpg,6,birman
+2,val_base,oxford-iiit-pet/images/Bombay_146.jpg,7,bombay
+2,val_base,oxford-iiit-pet/images/Bombay_178.jpg,7,bombay
+2,val_base,oxford-iiit-pet/images/Bombay_105.jpg,7,bombay
+2,val_base,oxford-iiit-pet/images/Bombay_13.jpg,7,bombay
+2,val_base,oxford-iiit-pet/images/boxer_168.jpg,8,boxer
+2,val_base,oxford-iiit-pet/images/boxer_140.jpg,8,boxer
+2,val_base,oxford-iiit-pet/images/boxer_14.jpg,8,boxer
+2,val_base,oxford-iiit-pet/images/boxer_182.jpg,8,boxer
+2,val_base,oxford-iiit-pet/images/British_Shorthair_181.jpg,9,british shorthair
+2,val_base,oxford-iiit-pet/images/British_Shorthair_168.jpg,9,british shorthair
+2,val_base,oxford-iiit-pet/images/British_Shorthair_204.jpg,9,british shorthair
+2,val_base,oxford-iiit-pet/images/British_Shorthair_133.jpg,9,british shorthair
+2,val_base,oxford-iiit-pet/images/chihuahua_176.jpg,10,chihuahua
+2,val_base,oxford-iiit-pet/images/chihuahua_160.jpg,10,chihuahua
+2,val_base,oxford-iiit-pet/images/chihuahua_180.jpg,10,chihuahua
+2,val_base,oxford-iiit-pet/images/chihuahua_151.jpg,10,chihuahua
+2,val_base,oxford-iiit-pet/images/Egyptian_Mau_193.jpg,11,egyptian mau
+2,val_base,oxford-iiit-pet/images/Egyptian_Mau_15.jpg,11,egyptian mau
+2,val_base,oxford-iiit-pet/images/Egyptian_Mau_186.jpg,11,egyptian mau
+2,val_base,oxford-iiit-pet/images/Egyptian_Mau_176.jpg,11,egyptian mau
+2,val_base,oxford-iiit-pet/images/english_cocker_spaniel_148.jpg,12,english cocker spaniel
+2,val_base,oxford-iiit-pet/images/english_cocker_spaniel_168.jpg,12,english cocker spaniel
+2,val_base,oxford-iiit-pet/images/english_cocker_spaniel_176.jpg,12,english cocker spaniel
+2,val_base,oxford-iiit-pet/images/english_cocker_spaniel_152.jpg,12,english cocker spaniel
+2,val_base,oxford-iiit-pet/images/english_setter_171.jpg,13,english setter
+2,val_base,oxford-iiit-pet/images/english_setter_138.jpg,13,english setter
+2,val_base,oxford-iiit-pet/images/english_setter_188.jpg,13,english setter
+2,val_base,oxford-iiit-pet/images/english_setter_173.jpg,13,english setter
+2,val_base,oxford-iiit-pet/images/german_shorthaired_178.jpg,14,german shorthaired
+2,val_base,oxford-iiit-pet/images/german_shorthaired_153.jpg,14,german shorthaired
+2,val_base,oxford-iiit-pet/images/german_shorthaired_166.jpg,14,german shorthaired
+2,val_base,oxford-iiit-pet/images/german_shorthaired_180.jpg,14,german shorthaired
+2,val_base,oxford-iiit-pet/images/great_pyrenees_146.jpg,15,great pyrenees
+2,val_base,oxford-iiit-pet/images/great_pyrenees_184.jpg,15,great pyrenees
+2,val_base,oxford-iiit-pet/images/great_pyrenees_181.jpg,15,great pyrenees
+2,val_base,oxford-iiit-pet/images/great_pyrenees_157.jpg,15,great pyrenees
+2,val_base,oxford-iiit-pet/images/havanese_172.jpg,16,havanese
+2,val_base,oxford-iiit-pet/images/havanese_145.jpg,16,havanese
+2,val_base,oxford-iiit-pet/images/havanese_154.jpg,16,havanese
+2,val_base,oxford-iiit-pet/images/havanese_137.jpg,16,havanese
+2,val_base,oxford-iiit-pet/images/japanese_chin_187.jpg,17,japanese chin
+2,val_base,oxford-iiit-pet/images/japanese_chin_131.jpg,17,japanese chin
+2,val_base,oxford-iiit-pet/images/japanese_chin_174.jpg,17,japanese chin
+2,val_base,oxford-iiit-pet/images/japanese_chin_14.jpg,17,japanese chin
+2,val_base,oxford-iiit-pet/images/keeshond_163.jpg,18,keeshond
+2,val_base,oxford-iiit-pet/images/keeshond_18.jpg,18,keeshond
+2,val_base,oxford-iiit-pet/images/keeshond_180.jpg,18,keeshond
+2,val_base,oxford-iiit-pet/images/keeshond_187.jpg,18,keeshond
+3,train_base,oxford-iiit-pet/images/Abyssinian_133.jpg,0,abyssinian
+3,train_base,oxford-iiit-pet/images/Abyssinian_192.jpg,0,abyssinian
+3,train_base,oxford-iiit-pet/images/Abyssinian_180.jpg,0,abyssinian
+3,train_base,oxford-iiit-pet/images/Abyssinian_120.jpg,0,abyssinian
+3,train_base,oxford-iiit-pet/images/Abyssinian_154.jpg,0,abyssinian
+3,train_base,oxford-iiit-pet/images/Abyssinian_17.jpg,0,abyssinian
+3,train_base,oxford-iiit-pet/images/Abyssinian_111.jpg,0,abyssinian
+3,train_base,oxford-iiit-pet/images/Abyssinian_101.jpg,0,abyssinian
+3,train_base,oxford-iiit-pet/images/american_bulldog_176.jpg,1,american bulldog
+3,train_base,oxford-iiit-pet/images/american_bulldog_136.jpg,1,american bulldog
+3,train_base,oxford-iiit-pet/images/american_bulldog_19.jpg,1,american bulldog
+3,train_base,oxford-iiit-pet/images/american_bulldog_131.jpg,1,american bulldog
+3,train_base,oxford-iiit-pet/images/american_bulldog_125.jpg,1,american bulldog
+3,train_base,oxford-iiit-pet/images/american_bulldog_202.jpg,1,american bulldog
+3,train_base,oxford-iiit-pet/images/american_bulldog_189.jpg,1,american bulldog
+3,train_base,oxford-iiit-pet/images/american_bulldog_197.jpg,1,american bulldog
+3,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_167.jpg,2,american pit bull terrier
+3,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_156.jpg,2,american pit bull terrier
+3,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_125.jpg,2,american pit bull terrier
+3,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_135.jpg,2,american pit bull terrier
+3,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_188.jpg,2,american pit bull terrier
+3,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_175.jpg,2,american pit bull terrier
+3,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_155.jpg,2,american pit bull terrier
+3,train_base,oxford-iiit-pet/images/american_pit_bull_terrier_100.jpg,2,american pit bull terrier
+3,train_base,oxford-iiit-pet/images/basset_hound_110.jpg,3,basset hound
+3,train_base,oxford-iiit-pet/images/basset_hound_121.jpg,3,basset hound
+3,train_base,oxford-iiit-pet/images/basset_hound_186.jpg,3,basset hound
+3,train_base,oxford-iiit-pet/images/basset_hound_108.jpg,3,basset hound
+3,train_base,oxford-iiit-pet/images/basset_hound_142.jpg,3,basset hound
+3,train_base,oxford-iiit-pet/images/basset_hound_104.jpg,3,basset hound
+3,train_base,oxford-iiit-pet/images/basset_hound_137.jpg,3,basset hound
+3,train_base,oxford-iiit-pet/images/basset_hound_170.jpg,3,basset hound
+3,train_base,oxford-iiit-pet/images/beagle_191.jpg,4,beagle
+3,train_base,oxford-iiit-pet/images/beagle_158.jpg,4,beagle
+3,train_base,oxford-iiit-pet/images/beagle_163.jpg,4,beagle
+3,train_base,oxford-iiit-pet/images/beagle_16.jpg,4,beagle
+3,train_base,oxford-iiit-pet/images/beagle_188.jpg,4,beagle
+3,train_base,oxford-iiit-pet/images/beagle_165.jpg,4,beagle
+3,train_base,oxford-iiit-pet/images/beagle_118.jpg,4,beagle
+3,train_base,oxford-iiit-pet/images/beagle_154.jpg,4,beagle
+3,train_base,oxford-iiit-pet/images/Bengal_113.jpg,5,bengal
+3,train_base,oxford-iiit-pet/images/Bengal_103.jpg,5,bengal
+3,train_base,oxford-iiit-pet/images/Bengal_119.jpg,5,bengal
+3,train_base,oxford-iiit-pet/images/Bengal_173.jpg,5,bengal
+3,train_base,oxford-iiit-pet/images/Bengal_130.jpg,5,bengal
+3,train_base,oxford-iiit-pet/images/Bengal_14.jpg,5,bengal
+3,train_base,oxford-iiit-pet/images/Bengal_163.jpg,5,bengal
+3,train_base,oxford-iiit-pet/images/Bengal_145.jpg,5,bengal
+3,train_base,oxford-iiit-pet/images/Birman_161.jpg,6,birman
+3,train_base,oxford-iiit-pet/images/Birman_175.jpg,6,birman
+3,train_base,oxford-iiit-pet/images/Birman_158.jpg,6,birman
+3,train_base,oxford-iiit-pet/images/Birman_183.jpg,6,birman
+3,train_base,oxford-iiit-pet/images/Birman_152.jpg,6,birman
+3,train_base,oxford-iiit-pet/images/Birman_179.jpg,6,birman
+3,train_base,oxford-iiit-pet/images/Birman_160.jpg,6,birman
+3,train_base,oxford-iiit-pet/images/Birman_134.jpg,6,birman
+3,train_base,oxford-iiit-pet/images/Bombay_150.jpg,7,bombay
+3,train_base,oxford-iiit-pet/images/Bombay_101.jpg,7,bombay
+3,train_base,oxford-iiit-pet/images/Bombay_139.jpg,7,bombay
+3,train_base,oxford-iiit-pet/images/Bombay_121.jpg,7,bombay
+3,train_base,oxford-iiit-pet/images/Bombay_145.jpg,7,bombay
+3,train_base,oxford-iiit-pet/images/Bombay_185.jpg,7,bombay
+3,train_base,oxford-iiit-pet/images/Bombay_113.jpg,7,bombay
+3,train_base,oxford-iiit-pet/images/Bombay_130.jpg,7,bombay
+3,train_base,oxford-iiit-pet/images/boxer_180.jpg,8,boxer
+3,train_base,oxford-iiit-pet/images/boxer_134.jpg,8,boxer
+3,train_base,oxford-iiit-pet/images/boxer_136.jpg,8,boxer
+3,train_base,oxford-iiit-pet/images/boxer_116.jpg,8,boxer
+3,train_base,oxford-iiit-pet/images/boxer_109.jpg,8,boxer
+3,train_base,oxford-iiit-pet/images/boxer_163.jpg,8,boxer
+3,train_base,oxford-iiit-pet/images/boxer_181.jpg,8,boxer
+3,train_base,oxford-iiit-pet/images/boxer_111.jpg,8,boxer
+3,train_base,oxford-iiit-pet/images/British_Shorthair_160.jpg,9,british shorthair
+3,train_base,oxford-iiit-pet/images/British_Shorthair_108.jpg,9,british shorthair
+3,train_base,oxford-iiit-pet/images/British_Shorthair_17.jpg,9,british shorthair
+3,train_base,oxford-iiit-pet/images/British_Shorthair_121.jpg,9,british shorthair
+3,train_base,oxford-iiit-pet/images/British_Shorthair_101.jpg,9,british shorthair
+3,train_base,oxford-iiit-pet/images/British_Shorthair_151.jpg,9,british shorthair
+3,train_base,oxford-iiit-pet/images/British_Shorthair_172.jpg,9,british shorthair
+3,train_base,oxford-iiit-pet/images/British_Shorthair_170.jpg,9,british shorthair
+3,train_base,oxford-iiit-pet/images/chihuahua_117.jpg,10,chihuahua
+3,train_base,oxford-iiit-pet/images/chihuahua_105.jpg,10,chihuahua
+3,train_base,oxford-iiit-pet/images/chihuahua_188.jpg,10,chihuahua
+3,train_base,oxford-iiit-pet/images/chihuahua_189.jpg,10,chihuahua
+3,train_base,oxford-iiit-pet/images/chihuahua_154.jpg,10,chihuahua
+3,train_base,oxford-iiit-pet/images/chihuahua_148.jpg,10,chihuahua
+3,train_base,oxford-iiit-pet/images/chihuahua_177.jpg,10,chihuahua
+3,train_base,oxford-iiit-pet/images/chihuahua_140.jpg,10,chihuahua
+3,train_base,oxford-iiit-pet/images/Egyptian_Mau_185.jpg,11,egyptian mau
+3,train_base,oxford-iiit-pet/images/Egyptian_Mau_134.jpg,11,egyptian mau
+3,train_base,oxford-iiit-pet/images/Egyptian_Mau_104.jpg,11,egyptian mau
+3,train_base,oxford-iiit-pet/images/Egyptian_Mau_150.jpg,11,egyptian mau
+3,train_base,oxford-iiit-pet/images/Egyptian_Mau_10.jpg,11,egyptian mau
+3,train_base,oxford-iiit-pet/images/Egyptian_Mau_110.jpg,11,egyptian mau
+3,train_base,oxford-iiit-pet/images/Egyptian_Mau_116.jpg,11,egyptian mau
+3,train_base,oxford-iiit-pet/images/Egyptian_Mau_195.jpg,11,egyptian mau
+3,train_base,oxford-iiit-pet/images/english_cocker_spaniel_125.jpg,12,english cocker spaniel
+3,train_base,oxford-iiit-pet/images/english_cocker_spaniel_155.jpg,12,english cocker spaniel
+3,train_base,oxford-iiit-pet/images/english_cocker_spaniel_137.jpg,12,english cocker spaniel
+3,train_base,oxford-iiit-pet/images/english_cocker_spaniel_133.jpg,12,english cocker spaniel
+3,train_base,oxford-iiit-pet/images/english_cocker_spaniel_119.jpg,12,english cocker spaniel
+3,train_base,oxford-iiit-pet/images/english_cocker_spaniel_104.jpg,12,english cocker spaniel
+3,train_base,oxford-iiit-pet/images/english_cocker_spaniel_143.jpg,12,english cocker spaniel
+3,train_base,oxford-iiit-pet/images/english_cocker_spaniel_14.jpg,12,english cocker spaniel
+3,train_base,oxford-iiit-pet/images/english_setter_150.jpg,13,english setter
+3,train_base,oxford-iiit-pet/images/english_setter_119.jpg,13,english setter
+3,train_base,oxford-iiit-pet/images/english_setter_154.jpg,13,english setter
+3,train_base,oxford-iiit-pet/images/english_setter_187.jpg,13,english setter
+3,train_base,oxford-iiit-pet/images/english_setter_166.jpg,13,english setter
+3,train_base,oxford-iiit-pet/images/english_setter_177.jpg,13,english setter
+3,train_base,oxford-iiit-pet/images/english_setter_155.jpg,13,english setter
+3,train_base,oxford-iiit-pet/images/english_setter_181.jpg,13,english setter
+3,train_base,oxford-iiit-pet/images/german_shorthaired_114.jpg,14,german shorthaired
+3,train_base,oxford-iiit-pet/images/german_shorthaired_171.jpg,14,german shorthaired
+3,train_base,oxford-iiit-pet/images/german_shorthaired_135.jpg,14,german shorthaired
+3,train_base,oxford-iiit-pet/images/german_shorthaired_162.jpg,14,german shorthaired
+3,train_base,oxford-iiit-pet/images/german_shorthaired_130.jpg,14,german shorthaired
+3,train_base,oxford-iiit-pet/images/german_shorthaired_141.jpg,14,german shorthaired
+3,train_base,oxford-iiit-pet/images/german_shorthaired_187.jpg,14,german shorthaired
+3,train_base,oxford-iiit-pet/images/german_shorthaired_133.jpg,14,german shorthaired
+3,train_base,oxford-iiit-pet/images/great_pyrenees_175.jpg,15,great pyrenees
+3,train_base,oxford-iiit-pet/images/great_pyrenees_144.jpg,15,great pyrenees
+3,train_base,oxford-iiit-pet/images/great_pyrenees_179.jpg,15,great pyrenees
+3,train_base,oxford-iiit-pet/images/great_pyrenees_150.jpg,15,great pyrenees
+3,train_base,oxford-iiit-pet/images/great_pyrenees_101.jpg,15,great pyrenees
+3,train_base,oxford-iiit-pet/images/great_pyrenees_161.jpg,15,great pyrenees
+3,train_base,oxford-iiit-pet/images/great_pyrenees_147.jpg,15,great pyrenees
+3,train_base,oxford-iiit-pet/images/great_pyrenees_102.jpg,15,great pyrenees
+3,train_base,oxford-iiit-pet/images/havanese_152.jpg,16,havanese
+3,train_base,oxford-iiit-pet/images/havanese_189.jpg,16,havanese
+3,train_base,oxford-iiit-pet/images/havanese_186.jpg,16,havanese
+3,train_base,oxford-iiit-pet/images/havanese_117.jpg,16,havanese
+3,train_base,oxford-iiit-pet/images/havanese_106.jpg,16,havanese
+3,train_base,oxford-iiit-pet/images/havanese_144.jpg,16,havanese
+3,train_base,oxford-iiit-pet/images/havanese_165.jpg,16,havanese
+3,train_base,oxford-iiit-pet/images/havanese_149.jpg,16,havanese
+3,train_base,oxford-iiit-pet/images/japanese_chin_150.jpg,17,japanese chin
+3,train_base,oxford-iiit-pet/images/japanese_chin_188.jpg,17,japanese chin
+3,train_base,oxford-iiit-pet/images/japanese_chin_140.jpg,17,japanese chin
+3,train_base,oxford-iiit-pet/images/japanese_chin_17.jpg,17,japanese chin
+3,train_base,oxford-iiit-pet/images/japanese_chin_101.jpg,17,japanese chin
+3,train_base,oxford-iiit-pet/images/japanese_chin_107.jpg,17,japanese chin
+3,train_base,oxford-iiit-pet/images/japanese_chin_183.jpg,17,japanese chin
+3,train_base,oxford-iiit-pet/images/japanese_chin_153.jpg,17,japanese chin
+3,train_base,oxford-iiit-pet/images/keeshond_132.jpg,18,keeshond
+3,train_base,oxford-iiit-pet/images/keeshond_160.jpg,18,keeshond
+3,train_base,oxford-iiit-pet/images/keeshond_14.jpg,18,keeshond
+3,train_base,oxford-iiit-pet/images/keeshond_184.jpg,18,keeshond
+3,train_base,oxford-iiit-pet/images/keeshond_141.jpg,18,keeshond
+3,train_base,oxford-iiit-pet/images/keeshond_121.jpg,18,keeshond
+3,train_base,oxford-iiit-pet/images/keeshond_147.jpg,18,keeshond
+3,train_base,oxford-iiit-pet/images/keeshond_122.jpg,18,keeshond
+3,val_base,oxford-iiit-pet/images/Abyssinian_12.jpg,0,abyssinian
+3,val_base,oxford-iiit-pet/images/Abyssinian_185.jpg,0,abyssinian
+3,val_base,oxford-iiit-pet/images/Abyssinian_181.jpg,0,abyssinian
+3,val_base,oxford-iiit-pet/images/Abyssinian_109.jpg,0,abyssinian
+3,val_base,oxford-iiit-pet/images/american_bulldog_175.jpg,1,american bulldog
+3,val_base,oxford-iiit-pet/images/american_bulldog_183.jpg,1,american bulldog
+3,val_base,oxford-iiit-pet/images/american_bulldog_118.jpg,1,american bulldog
+3,val_base,oxford-iiit-pet/images/american_bulldog_107.jpg,1,american bulldog
+3,val_base,oxford-iiit-pet/images/american_pit_bull_terrier_171.jpg,2,american pit bull terrier
+3,val_base,oxford-iiit-pet/images/american_pit_bull_terrier_124.jpg,2,american pit bull terrier
+3,val_base,oxford-iiit-pet/images/american_pit_bull_terrier_18.jpg,2,american pit bull terrier
+3,val_base,oxford-iiit-pet/images/american_pit_bull_terrier_120.jpg,2,american pit bull terrier
+3,val_base,oxford-iiit-pet/images/basset_hound_13.jpg,3,basset hound
+3,val_base,oxford-iiit-pet/images/basset_hound_157.jpg,3,basset hound
+3,val_base,oxford-iiit-pet/images/basset_hound_168.jpg,3,basset hound
+3,val_base,oxford-iiit-pet/images/basset_hound_173.jpg,3,basset hound
+3,val_base,oxford-iiit-pet/images/beagle_172.jpg,4,beagle
+3,val_base,oxford-iiit-pet/images/beagle_135.jpg,4,beagle
+3,val_base,oxford-iiit-pet/images/beagle_143.jpg,4,beagle
+3,val_base,oxford-iiit-pet/images/beagle_181.jpg,4,beagle
+3,val_base,oxford-iiit-pet/images/Bengal_166.jpg,5,bengal
+3,val_base,oxford-iiit-pet/images/Bengal_15.jpg,5,bengal
+3,val_base,oxford-iiit-pet/images/Bengal_105.jpg,5,bengal
+3,val_base,oxford-iiit-pet/images/Bengal_110.jpg,5,bengal
+3,val_base,oxford-iiit-pet/images/Birman_116.jpg,6,birman
+3,val_base,oxford-iiit-pet/images/Birman_174.jpg,6,birman
+3,val_base,oxford-iiit-pet/images/Birman_109.jpg,6,birman
+3,val_base,oxford-iiit-pet/images/Birman_135.jpg,6,birman
+3,val_base,oxford-iiit-pet/images/Bombay_105.jpg,7,bombay
+3,val_base,oxford-iiit-pet/images/Bombay_148.jpg,7,bombay
+3,val_base,oxford-iiit-pet/images/Bombay_167.jpg,7,bombay
+3,val_base,oxford-iiit-pet/images/Bombay_16.jpg,7,bombay
+3,val_base,oxford-iiit-pet/images/boxer_173.jpg,8,boxer
+3,val_base,oxford-iiit-pet/images/boxer_170.jpg,8,boxer
+3,val_base,oxford-iiit-pet/images/boxer_175.jpg,8,boxer
+3,val_base,oxford-iiit-pet/images/boxer_14.jpg,8,boxer
+3,val_base,oxford-iiit-pet/images/British_Shorthair_168.jpg,9,british shorthair
+3,val_base,oxford-iiit-pet/images/British_Shorthair_124.jpg,9,british shorthair
+3,val_base,oxford-iiit-pet/images/British_Shorthair_114.jpg,9,british shorthair
+3,val_base,oxford-iiit-pet/images/British_Shorthair_129.jpg,9,british shorthair
+3,val_base,oxford-iiit-pet/images/chihuahua_18.jpg,10,chihuahua
+3,val_base,oxford-iiit-pet/images/chihuahua_122.jpg,10,chihuahua
+3,val_base,oxford-iiit-pet/images/chihuahua_130.jpg,10,chihuahua
+3,val_base,oxford-iiit-pet/images/chihuahua_160.jpg,10,chihuahua
+3,val_base,oxford-iiit-pet/images/Egyptian_Mau_143.jpg,11,egyptian mau
+3,val_base,oxford-iiit-pet/images/Egyptian_Mau_168.jpg,11,egyptian mau
+3,val_base,oxford-iiit-pet/images/Egyptian_Mau_182.jpg,11,egyptian mau
+3,val_base,oxford-iiit-pet/images/Egyptian_Mau_157.jpg,11,egyptian mau
+3,val_base,oxford-iiit-pet/images/english_cocker_spaniel_188.jpg,12,english cocker spaniel
+3,val_base,oxford-iiit-pet/images/english_cocker_spaniel_167.jpg,12,english cocker spaniel
+3,val_base,oxford-iiit-pet/images/english_cocker_spaniel_170.jpg,12,english cocker spaniel
+3,val_base,oxford-iiit-pet/images/english_cocker_spaniel_152.jpg,12,english cocker spaniel
+3,val_base,oxford-iiit-pet/images/english_setter_151.jpg,13,english setter
+3,val_base,oxford-iiit-pet/images/english_setter_105.jpg,13,english setter
+3,val_base,oxford-iiit-pet/images/english_setter_138.jpg,13,english setter
+3,val_base,oxford-iiit-pet/images/english_setter_134.jpg,13,english setter
+3,val_base,oxford-iiit-pet/images/german_shorthaired_152.jpg,14,german shorthaired
+3,val_base,oxford-iiit-pet/images/german_shorthaired_180.jpg,14,german shorthaired
+3,val_base,oxford-iiit-pet/images/german_shorthaired_127.jpg,14,german shorthaired
+3,val_base,oxford-iiit-pet/images/german_shorthaired_138.jpg,14,german shorthaired
+3,val_base,oxford-iiit-pet/images/great_pyrenees_184.jpg,15,great pyrenees
+3,val_base,oxford-iiit-pet/images/great_pyrenees_125.jpg,15,great pyrenees
+3,val_base,oxford-iiit-pet/images/great_pyrenees_130.jpg,15,great pyrenees
+3,val_base,oxford-iiit-pet/images/great_pyrenees_111.jpg,15,great pyrenees
+3,val_base,oxford-iiit-pet/images/havanese_127.jpg,16,havanese
+3,val_base,oxford-iiit-pet/images/havanese_172.jpg,16,havanese
+3,val_base,oxford-iiit-pet/images/havanese_184.jpg,16,havanese
+3,val_base,oxford-iiit-pet/images/havanese_185.jpg,16,havanese
+3,val_base,oxford-iiit-pet/images/japanese_chin_152.jpg,17,japanese chin
+3,val_base,oxford-iiit-pet/images/japanese_chin_11.jpg,17,japanese chin
+3,val_base,oxford-iiit-pet/images/japanese_chin_166.jpg,17,japanese chin
+3,val_base,oxford-iiit-pet/images/japanese_chin_114.jpg,17,japanese chin
+3,val_base,oxford-iiit-pet/images/keeshond_110.jpg,18,keeshond
+3,val_base,oxford-iiit-pet/images/keeshond_163.jpg,18,keeshond
+3,val_base,oxford-iiit-pet/images/keeshond_173.jpg,18,keeshond
+3,val_base,oxford-iiit-pet/images/keeshond_180.jpg,18,keeshond

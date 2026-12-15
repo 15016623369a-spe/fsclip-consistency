@@ -1,0 +1,84 @@
+2026-12-01 00:36:45 | INFO | 
+2026-12-01 00:36:45 | INFO | ######################################################################
+2026-12-01 00:36:45 | INFO | # Step 0  environment
+2026-12-01 00:36:45 | INFO | ######################################################################
+2026-12-01 00:36:45 | INFO |       time: 2026-12-01T00:36:45
+2026-12-01 00:36:45 | INFO |       host: jacedeMacBook-Air.local
+2026-12-01 00:36:45 | INFO |   platform: macOS-15.6-arm64-arm-64bit
+2026-12-01 00:36:45 | INFO |     python: 3.10.22
+2026-12-01 00:36:45 | INFO |      torch: 2.14.1
+2026-12-01 00:36:45 | INFO |     device: mps
+2026-12-01 00:36:45 | INFO | git_commit: d19ce3f-dirty
+2026-12-01 00:36:45 | INFO |       args: {'dataset': 'flowers102', 'shots': 4, 'seed': 1, 'lam': 8.0, 'epochs': 30, 'n_views': 8, 'n_show': 8, 'backbone': 'ViT-B/16', 'root': 'data', 'cache': 'cache', 'out': 'outputs/demo', 'device': 'auto', 'num_workers': 2}
+2026-12-01 00:36:45 | INFO | 
+2026-12-01 00:36:45 | INFO | ######################################################################
+2026-12-01 00:36:45 | INFO | # Step 1  load CLIP ViT-B/16 + flowers102 base-to-new task (K=4, seed=1)
+2026-12-01 00:36:45 | INFO | ######################################################################
+2026-12-01 00:40:08 | INFO | flowers102: 102 classes | train 1020 | val 1020 | test 6149 | split=oxford_official
+2026-12-01 00:40:08 | INFO | [flowers102] K=4 seed=1 | base classes 51 / new classes 51 | train(base) 204 | val(base) 204 | test base 2473 / new 3676 | split=oxford_official
+2026-12-01 00:40:08 | INFO | encoding 204 images x 8 view(s) [train] -> flowers102_ViT-B-16_train8_b111df6d.pt
+2026-12-01 00:40:33 | INFO |   encoded 1280/1632
+2026-12-01 00:40:49 | INFO | encoding 204 images x 1 view(s) [eval] -> flowers102_ViT-B-16_eval1_02456a3f.pt
+2026-12-01 00:41:04 | INFO | encoding 2473 images x 1 view(s) [eval] -> flowers102_ViT-B-16_eval1_02456a3f.pt
+2026-12-01 00:41:29 | INFO |   encoded 1280/2473
+2026-12-01 00:42:00 | INFO | encoding 3676 images x 1 view(s) [eval] -> flowers102_ViT-B-16_eval1_02456a3f.pt
+2026-12-01 00:42:25 | INFO |   encoded 1280/3676
+2026-12-01 00:42:49 | INFO |   encoded 2560/3676
+2026-12-01 00:43:20 | INFO | base classes (first 5): ['pink primrose', 'hard-leaved pocket orchid', 'canterbury bells', 'sweet pea', 'english marigold']
+2026-12-01 00:43:20 | INFO | new  classes (first 5): ['wild pansy', 'primula', 'sunflower', 'pelargonium', 'bishop of llandaff']  <- never seen in training
+2026-12-01 00:43:20 | INFO | 
+2026-12-01 00:43:20 | INFO | ######################################################################
+2026-12-01 00:43:20 | INFO | # Step 2  zero-shot CLIP
+2026-12-01 00:43:20 | INFO | ######################################################################
+2026-12-01 00:43:20 | INFO | zero-shot: base 71.29 | new 77.75 | HM 74.38
+2026-12-01 00:43:20 | INFO | 
+2026-12-01 00:43:20 | INFO | ######################################################################
+2026-12-01 00:43:20 | INFO | # Step 3  train text prompt: CoOp (λ=0), 30 epochs
+2026-12-01 00:43:20 | INFO | ######################################################################
+2026-12-01 00:43:25 | INFO |   ep   1/30 lr 1.00e-05 loss 1.7072 (ce 1.7072, 1-cos 0.0331) train_acc 62.3 val_acc 71.6
+2026-12-01 00:43:38 | INFO |   ep   5/30 lr 1.91e-03 loss 0.7331 (ce 0.7331, 1-cos 0.1565) train_acc 77.5 val_acc 84.3
+2026-12-01 00:43:54 | INFO |   ep  10/30 lr 1.59e-03 loss 0.3886 (ce 0.3886, 1-cos 0.2389) train_acc 90.2 val_acc 89.2
+2026-12-01 00:44:10 | INFO |   ep  15/30 lr 1.10e-03 loss 0.2356 (ce 0.2356, 1-cos 0.3375) train_acc 97.1 val_acc 91.7
+2026-12-01 00:44:27 | INFO |   ep  20/30 lr 5.93e-04 loss 0.1924 (ce 0.1924, 1-cos 0.3291) train_acc 97.5 val_acc 92.2
+2026-12-01 00:44:43 | INFO |   ep  25/30 lr 1.91e-04 loss 0.1643 (ce 0.1643, 1-cos 0.3657) train_acc 97.5 val_acc 92.6
+2026-12-01 00:44:59 | INFO |   ep  30/30 lr 5.48e-06 loss 0.1385 (ce 0.1385, 1-cos 0.3747) train_acc 97.5 val_acc 92.6
+2026-12-01 00:44:59 | INFO | CoOp (λ=0): base 89.81 | new 70.67 | HM 79.10 | 98.8s, 210 steps
+2026-12-01 00:44:59 | INFO | 
+2026-12-01 00:44:59 | INFO | ######################################################################
+2026-12-01 00:44:59 | INFO | # Step 3  train text prompt: Ours (λ=8), 30 epochs
+2026-12-01 00:44:59 | INFO | ######################################################################
+2026-12-01 00:45:03 | INFO |   ep   1/30 lr 1.00e-05 loss 1.9703 (ce 1.7071, 1-cos 0.0329) train_acc 62.3 val_acc 71.6
+2026-12-01 00:45:16 | INFO |   ep   5/30 lr 1.91e-03 loss 1.1630 (ce 0.8483, 1-cos 0.0393) train_acc 74.5 val_acc 77.5
+2026-12-01 00:45:32 | INFO |   ep  10/30 lr 1.59e-03 loss 0.9361 (ce 0.6597, 1-cos 0.0346) train_acc 80.9 val_acc 81.9
+2026-12-01 00:45:48 | INFO |   ep  15/30 lr 1.10e-03 loss 0.8012 (ce 0.5476, 1-cos 0.0317) train_acc 86.8 val_acc 85.8
+2026-12-01 00:46:05 | INFO |   ep  20/30 lr 5.93e-04 loss 0.7550 (ce 0.5040, 1-cos 0.0314) train_acc 85.8 val_acc 88.2
+2026-12-01 00:46:21 | INFO |   ep  25/30 lr 1.91e-04 loss 0.7283 (ce 0.4779, 1-cos 0.0313) train_acc 89.7 val_acc 88.2
+2026-12-01 00:46:38 | INFO |   ep  30/30 lr 5.48e-06 loss 0.7027 (ce 0.4490, 1-cos 0.0317) train_acc 92.6 val_acc 89.2
+2026-12-01 00:46:38 | INFO | Ours (λ=8): base 85.12 | new 74.84 | HM 79.65 | 98.4s, 210 steps
+2026-12-01 00:46:38 | INFO | 
+2026-12-01 00:46:38 | INFO | ######################################################################
+2026-12-01 00:46:38 | INFO | # Step 4  results (flowers102, K=4, seed=1; test base 2473 / new 3676 imgs)
+2026-12-01 00:46:38 | INFO | ######################################################################
+2026-12-01 00:46:38 | INFO | method              base     new      HM   train s    dev MB
+2026-12-01 00:46:38 | INFO | Zero-shot CLIP     71.29   77.75   74.38       0.0         -
+2026-12-01 00:46:38 | INFO | CoOp (λ=0)         89.81   70.67   79.10      98.8      3588
+2026-12-01 00:46:38 | INFO | Ours (λ=8)         85.12   74.84   79.65      98.4      3588
+2026-12-01 00:46:38 | INFO | 
+2026-12-01 00:46:38 | INFO | ######################################################################
+2026-12-01 00:46:38 | INFO | # Step 5  live inference on 8 unseen NEW-class test images
+2026-12-01 00:46:38 | INFO | ######################################################################
+2026-12-01 00:46:39 | INFO | image_00612.jpg | GT=watercress               | zero-shot=tree poppy               | ours=tree poppy               top3=[('tree poppy', 0.593), ('californian poppy', 0.225), ('mallow', 0.075)]
+2026-12-01 00:46:39 | INFO | image_04432.jpg | GT=canna lily               | zero-shot=canna lily               | ours=canna lily               top3=[('canna lily', 0.779), ('bearded iris', 0.156), ('bishop of llandaff', 0.022)]
+2026-12-01 00:46:39 | INFO | image_07818.jpg | GT=mexican petunia          | zero-shot=mexican petunia          | ours=mexican petunia          top3=[('mexican petunia', 0.852), ('geranium', 0.022), ('bearded iris', 0.02)]
+2026-12-01 00:46:39 | INFO | image_07577.jpg | GT=bougainvillea            | zero-shot=bougainvillea            | ours=bougainvillea            top3=[('bougainvillea', 0.939), ('azalea', 0.014), ('bishop of llandaff', 0.01)]
+2026-12-01 00:46:39 | INFO | image_07392.jpg | GT=foxglove                 | zero-shot=foxglove                 | ours=foxglove                 top3=[('foxglove', 0.432), ('clematis', 0.154), ('tree mallow', 0.116)]
+2026-12-01 00:46:39 | INFO | image_00282.jpg | GT=water lily               | zero-shot=water lily               | ours=water lily               top3=[('water lily', 0.994), ('lotus', 0.002), ('bromelia', 0.002)]
+2026-12-01 00:46:39 | INFO | image_01641.jpg | GT=clematis                 | zero-shot=clematis                 | ours=clematis                 top3=[('clematis', 0.992), ('tree mallow', 0.002), ('mexican petunia', 0.001)]
+2026-12-01 00:46:39 | INFO | image_00533.jpg | GT=cyclamen                 | zero-shot=cyclamen                 | ours=cyclamen                 top3=[('cyclamen', 0.809), ('spring crocus', 0.082), ('lotus', 0.058)]
+2026-12-01 00:46:48 | INFO | 
+2026-12-01 00:46:48 | INFO | ######################################################################
+2026-12-01 00:46:48 | INFO | # done
+2026-12-01 00:46:48 | INFO | ######################################################################
+2026-12-01 00:46:48 | INFO | log      : outputs/demo/20261201-003645/demo.log
+2026-12-01 00:46:48 | INFO | results  : outputs/demo/20261201-003645/results.json
+2026-12-01 00:46:48 | INFO | figure   : outputs/demo/20261201-003645/predictions_new_classes.png

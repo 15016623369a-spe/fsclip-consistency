@@ -1,0 +1,7 @@
+prompt: evidence/flowers102/prompt_lam8.pt (dataset=flowers102, K=4, λ=8) | label space: new (51 classes; base=51)
+
+data/flowers-102/jpg/image_00612.jpg
+  rank learned prompt                    zero-shot CLIP                    
+  1    tree poppy                 59.3%  tree poppy                 65.0%
+  2    californian poppy          22.5%  californian poppy          13.9%
+  3    mallow                      7.5%  mallow                      6.1%

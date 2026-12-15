@@ -1,0 +1,23 @@
+{
+  "time": "2026-12-15T08:49:13",
+  "host": "jacedeMacBook-Air.local",
+  "platform": "macOS-15.6-arm64-arm-64bit",
+  "python": "3.10.22",
+  "torch": "2.14.1",
+  "device": "mps",
+  "git_commit": "unknown",
+  "torchvision": "0.29.2",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "clip_commit": "d05afc436d78f1c48dc0dbf8e5980a9d471f35f6",
+  "memory": {
+    "total_gb": 16.0,
+    "available_gb": 5.02
+  },
+  "backbone_identity": {
+    "backbone": "ViT-B/16",
+    "weight_source": "/Users/jace/.cache/clip/ViT-B-16.pt",
+    "weight_sha256": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+    "param_digest": "254d1c9e3ac42680"
+  }
+}

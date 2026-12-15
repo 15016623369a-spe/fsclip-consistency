@@ -52,6 +52,10 @@ def get_args(argv=None):
 
 def main(argv=None):
     args = get_args(argv)
+    if args.epochs is not None and args.epochs < 1:
+        raise ValueError("epochs must be positive")
+    if len(set(args.seeds)) != len(args.seeds) or len(set(args.lambdas)) != len(args.lambdas):
+        raise ValueError("Duplicate seeds or lambdas would overwrite experiments")
     epochs = args.epochs or DEFAULT_EPOCHS.get(args.shots, 100)
     stamp = now_str()
     log = setup_logger(os.path.join(args.out, "logs", f"{args.dataset}_K{args.shots}_{stamp}.log"))
@@ -97,7 +101,7 @@ def main(argv=None):
             set_seed(seed)
             name = "coop" if lam == 0 else "ours"
             log.info(f"[{name} lambda={lam:g}] training {epochs} epochs on {len(t.train_base)} images "
-                     f"x {tf.train.shape[1]} views, {len(t.base_classnames)} base classes")
+                     f"x {args.n_views} views, {len(t.base_classnames)} base classes")
             m = PromptCLIP(clip_model, template, args.n_ctx, args.ctx_init)
             st = train_prompt(m, tf.train, tf.train_y, t.base_classnames, lam, epochs, device,
                               lr=args.lr, batch_size=args.batch_size, logger=log,

@@ -127,12 +127,59 @@ class PromptCLIP(nn.Module):
         return self.logit_scale * img_feats @ text_feats.t()
 
 
-def consistency_loss(learned: torch.Tensor, frozen: torch.Tensor) -> torch.Tensor:
-    """Mean (1 - cosine) between learned and frozen class text features (both normalised)."""
-    return (1.0 - (learned * frozen).sum(dim=-1)).mean()
+def _validate_class_weights(
+    class_weights: torch.Tensor,
+    num_classes: int,
+    device: torch.device,
+    dtype: torch.dtype,
+) -> torch.Tensor:
+    """Validate optional per-class consistency weights and align device/dtype."""
+    if class_weights.requires_grad:
+        raise ValueError("class_weights must not require gradients")
+    if class_weights.dim() != 1 or class_weights.shape[0] != num_classes:
+        raise ValueError(
+            f"class_weights must be 1D of length {num_classes}, got shape {tuple(class_weights.shape)}"
+        )
+    if not torch.isfinite(class_weights).all():
+        raise ValueError("class_weights contains non-finite values (NaN or Inf)")
+    if (class_weights < 0).any():
+        raise ValueError("class_weights must be non-negative")
+    if float(class_weights.sum().item()) <= 0.0:
+        raise ValueError("class_weights must have a strictly positive sum")
+    return class_weights.detach().to(device=device, dtype=dtype)
 
 
-def total_loss(logits, labels, learned, frozen, lam: float):
+def consistency_loss(
+    learned: torch.Tensor,
+    frozen: torch.Tensor,
+    class_weights: torch.Tensor | None = None,
+) -> torch.Tensor:
+    """Mean (optionally class-weighted) ``1 - cosine`` between learned and frozen text features."""
+    if learned.dim() != 2 or frozen.dim() != 2 or learned.shape != frozen.shape:
+        raise ValueError(
+            f"Expected matching 2D tensors for learned and frozen features, "
+            f"got {tuple(learned.shape)} and {tuple(frozen.shape)}"
+        )
+    if not torch.isfinite(learned).all() or not torch.isfinite(frozen).all():
+        raise ValueError("learned and frozen text features must be finite")
+    dists = 1.0 - (learned * frozen).sum(dim=-1)
+    if class_weights is None:
+        return dists.mean()
+    w = _validate_class_weights(class_weights, learned.shape[0], learned.device, dists.dtype)
+    return (w * dists).mean()
+
+
+def total_loss(
+    logits: torch.Tensor,
+    labels: torch.Tensor,
+    learned: torch.Tensor,
+    frozen: torch.Tensor,
+    lam: float,
+    class_weights: torch.Tensor | None = None,
+):
+    """Compute ``CE(logits, labels) + lam * consistency_loss(learned, frozen, class_weights)``."""
     ce = F.cross_entropy(logits, labels)
-    cons = consistency_loss(learned, frozen)
+    cons = consistency_loss(learned, frozen, class_weights=class_weights)
+    if lam == 0:
+        return ce, ce.detach(), cons.detach()
     return ce + lam * cons, ce.detach(), cons.detach()
